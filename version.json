@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "version": "2026.11.21.2",
-  "updated_at": "2026-11-21T14:58:29+08:00",
+  "version": "2026.12.01.1",
+  "updated_at": "2026-12-01T14:22:34+08:00",
   "components": {
     "maps": {
       "path": "maps",
-      "version": "2026.11.21.1",
+      "version": "2026.12.01.1",
       "chapters": 50,
       "layered_chapters": [],
       "description": "章节地图运行包，普通与困难共用底图；附道路概率缓存和地图投影数据"
