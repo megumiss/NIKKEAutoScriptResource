@@ -8,13 +8,13 @@ NKAS 在「部署配置（`config/deploy.yaml` → `Deploy.Git.ResourceRepositor
 | 路径 | 内容 |
 | --- | --- |
 | `version.json` | 整体版本、更新时间，以及各类数据的版本与说明 |
+| `campaign/` | 全 51 章 3D 导航网格（`navi.npz`）、相机参数、普通/困难关卡与机关真值（`chapters/ch00.json`–`ch50.json`）及 SHA-256 清单（`manifest.json`） |
 | `models/campaign/` | 自动推图场景、缩略小地图、展开小地图三个 ONNX 模型，及 `bundle.json` 和角色元数据；必须成套分发 |
-| `maps/chapter_XX/` | 章节地图运行包：`map.png`、`map.json`、`annotations.json`、`connectivity.json`；附 `source/map_data.npz` 道路概率缓存与地图投影数据 |
 | `lost-sector/` | 迷失地区 48 关攻略目录（`catalog.json`）、逐关数据（`sectors/`、`scenes/`）、渲染底图（`maps/`、`props/`、`previews/`）、动态图集（`crates/`、`rocks/`、`objects/`）与图标贴图（`icons/`、`sprites/`） |
 
 模型文件与元数据保持原始字节，模型 SHA-256 记录在对应角色 JSON 中；更新模型须同步版本绑定。
 
-后续新增的数据以 `maps/` 的同级目录加入，并在 `version.json` 的 `components` 中登记。
+后续新增的数据以 `campaign/` 的同级目录加入，并在 `version.json` 的 `components` 中登记。
 `scans/` 是 NKAS 扫描任务的本地暂存目录，不提交。
 
 ## 版本规则

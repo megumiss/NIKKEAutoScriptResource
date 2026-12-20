@@ -1,0 +1,2195 @@
+{
+  "schema_version": 1,
+  "version": "2026.12.20.1",
+  "generated_at": "2026-12-20T15:36:21+08:00",
+  "chapter_count": 51,
+  "difficulties": [
+    "normal",
+    "hard",
+    "story"
+  ],
+  "navi_file": "navi.npz",
+  "navi_sha256": "7d322d9e5f8bc036d492975668c716cca5627c6942772ac3aa262bb494e23174",
+  "total_navi_triangles": 62747,
+  "minimap_camera": {
+    "local_xyz": [
+      0.0,
+      25.0,
+      -18.0
+    ],
+    "local_quat_xyzw": [
+      0.46174863,
+      0.0,
+      0.0,
+      0.88701087
+    ],
+    "fov_deg": 60.0,
+    "near": 0.009999999776482582,
+    "far": 200.0,
+    "extension_scale": 1.5,
+    "lerp_speed": 2.0,
+    "road_rgba": [
+      0.0,
+      0.407843,
+      0.698039,
+      1.0
+    ],
+    "chroma_threshold": 89.0
+  },
+  "minimap_hud": {
+    "reference_client_wh": [
+      1776,
+      999
+    ],
+    "compact_raw_ui": [
+      380.0,
+      380.0
+    ],
+    "expanded_raw_ui": [
+      940.0,
+      940.0
+    ],
+    "compact_box_ltrb": [
+      27,
+      87,
+      225,
+      285
+    ],
+    "expanded_roi_ltrb": [
+      644,
+      280,
+      1130,
+      742
+    ],
+    "expanded_center_px": [
+      888.0,
+      499.5
+    ],
+    "expanded_full_h_px": 489.09375
+  },
+  "marker_offsets_y": {
+    "squad_ring": 0.1,
+    "enemy_normal": 0.01,
+    "enemy_ex": 0.01,
+    "enemy_boss": 0.01
+  },
+  "totals": {
+    "normal": {
+      "stages": 2236,
+      "doors": 133,
+      "triggers": 125,
+      "portals": 70,
+      "portal_sets": 35,
+      "items": 670
+    },
+    "hard": {
+      "stages": 1970,
+      "doors": 127,
+      "triggers": 119,
+      "portals": 70,
+      "portal_sets": 35,
+      "items": 283
+    },
+    "story": {
+      "stages": 452,
+      "doors": 133,
+      "triggers": 125,
+      "portals": 70,
+      "portal_sets": 35,
+      "items": 0
+    }
+  },
+  "chapters": [
+    {
+      "chapter": 0,
+      "key": "ch00",
+      "file": "chapters/ch00.json",
+      "sha256": "85059c91185b8583cc8b6e813904024e03ac33eb2e0166af19a5a4c28a8622ab",
+      "field_ids": {
+        "normal": "fcbg_cityforest_000",
+        "hard": "fcbg_cityforest_hard_000",
+        "story": "fcbg_cityforest_story_000"
+      },
+      "yaw_deg": 20.789,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 376,
+      "counts": {
+        "normal": {
+          "stages": 3,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 1
+        },
+        "hard": {
+          "stages": 3,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        },
+        "story": {
+          "stages": 3,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 1,
+      "key": "ch01",
+      "file": "chapters/ch01.json",
+      "sha256": "1a53b0a21c04cb75bad3b2eb9d380aa0523b3d66d82e8fa95e6d5a5bb6da1e22",
+      "field_ids": {
+        "normal": "fcbg_cityforest_003",
+        "hard": "fcbg_cityforest_hard_003",
+        "story": "fcbg_cityforest_story_003"
+      },
+      "yaw_deg": 20.186,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 817,
+      "counts": {
+        "normal": {
+          "stages": 16,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 3
+        },
+        "hard": {
+          "stages": 4,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 3
+        },
+        "story": {
+          "stages": 4,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 2,
+      "key": "ch02",
+      "file": "chapters/ch02.json",
+      "sha256": "5d8d8e7cf1be810bea8cc4750f88248a2e5e98e532048c6c4008b8a61c75e52d",
+      "field_ids": {
+        "normal": "fcbg_cityforest_001",
+        "hard": "fcbg_cityforest_hard_001",
+        "story": "fcbg_cityforest_story_001"
+      },
+      "yaw_deg": 24.938,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1030,
+      "counts": {
+        "normal": {
+          "stages": 21,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 5
+        },
+        "hard": {
+          "stages": 13,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 3
+        },
+        "story": {
+          "stages": 8,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 3,
+      "key": "ch03",
+      "file": "chapters/ch03.json",
+      "sha256": "7c1b63a0983834e3c40125a88c362c100635ee158e523806ddc42f921a956581",
+      "field_ids": {
+        "normal": "fcbg_cityforest_004",
+        "hard": "fcbg_cityforest_hard_004",
+        "story": "fcbg_cityforest_story_004"
+      },
+      "yaw_deg": 23.002,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1026,
+      "counts": {
+        "normal": {
+          "stages": 45,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 10
+        },
+        "hard": {
+          "stages": 17,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 4
+        },
+        "story": {
+          "stages": 7,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 4,
+      "key": "ch04",
+      "file": "chapters/ch04.json",
+      "sha256": "da3b32a9b7b9dcea82057a8ff067393237238efff2eee432affda8591e624c44",
+      "field_ids": {
+        "normal": "fcbg_cityforest_002",
+        "hard": "fcbg_cityforest_hard_002",
+        "story": "fcbg_cityforest_story_002"
+      },
+      "yaw_deg": 39.9999,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 972,
+      "counts": {
+        "normal": {
+          "stages": 32,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 11
+        },
+        "hard": {
+          "stages": 19,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 4
+        },
+        "story": {
+          "stages": 9,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 5,
+      "key": "ch05",
+      "file": "chapters/ch05.json",
+      "sha256": "ef8457c19a674f7fbceeee8859297ca93b9cd12c56b147828ff37c846e028e6f",
+      "field_ids": {
+        "normal": "fcbg_iceland_001",
+        "hard": "fcbg_iceland_hard_001",
+        "story": "fcbg_iceland_story_001"
+      },
+      "yaw_deg": 38.977,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 772,
+      "counts": {
+        "normal": {
+          "stages": 31,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 11
+        },
+        "hard": {
+          "stages": 22,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 4
+        },
+        "story": {
+          "stages": 11,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "key": "ch06",
+      "file": "chapters/ch06.json",
+      "sha256": "5881fae5a578737acf85a73795c88baac841407f7759f0c78b7a29d4d9969546",
+      "field_ids": {
+        "normal": "fcbg_iceland_002",
+        "hard": "fcbg_iceland_hard_002",
+        "story": "fcbg_iceland_story_002"
+      },
+      "yaw_deg": 23.549,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 951,
+      "counts": {
+        "normal": {
+          "stages": 40,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 11
+        },
+        "hard": {
+          "stages": 32,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 4
+        },
+        "story": {
+          "stages": 8,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "key": "ch07",
+      "file": "chapters/ch07.json",
+      "sha256": "397fee5e838658fa547a840221b4cc0b602ec29066f09a60b938eb2ed34dc47e",
+      "field_ids": {
+        "normal": "fcbg_iceland_003",
+        "hard": "fcbg_iceland_hard_003",
+        "story": "fcbg_iceland_story_003"
+      },
+      "yaw_deg": 42.345,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1215,
+      "counts": {
+        "normal": {
+          "stages": 43,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 11
+        },
+        "hard": {
+          "stages": 36,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 5
+        },
+        "story": {
+          "stages": 6,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 8,
+      "key": "ch08",
+      "file": "chapters/ch08.json",
+      "sha256": "ed89fe896fb753280fc6428945a36329716ec3ea083a4e3ebaf9009775160030",
+      "field_ids": {
+        "normal": "fcbg_wasteland_001",
+        "hard": "fcbg_wasteland_hard_001",
+        "story": "fcbg_wasteland_story_001"
+      },
+      "yaw_deg": 24.68,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 893,
+      "counts": {
+        "normal": {
+          "stages": 37,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 12
+        },
+        "hard": {
+          "stages": 29,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 5
+        },
+        "story": {
+          "stages": 7,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "key": "ch09",
+      "file": "chapters/ch09.json",
+      "sha256": "6a32729ff5f63d7611f79d47b3dc2dd765282b60fb053a9f986b3ff11841a922",
+      "field_ids": {
+        "normal": "fcbg_wasteland_002",
+        "hard": "fcbg_wasteland_hard_002",
+        "story": "fcbg_wasteland_story_002"
+      },
+      "yaw_deg": 34.5597,
+      "pitch_deg": 45.0001,
+      "fov_deg": 40.0,
+      "navi_triangles": 895,
+      "counts": {
+        "normal": {
+          "stages": 37,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 12
+        },
+        "hard": {
+          "stages": 29,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 5
+        },
+        "story": {
+          "stages": 6,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "key": "ch10",
+      "file": "chapters/ch10.json",
+      "sha256": "805b6a9fef6377731e0e9c3810f1e885202bf44abb618e1c602117abdfde555d",
+      "field_ids": {
+        "normal": "fcbg_desert_001",
+        "hard": "fcbg_desert_hard_001",
+        "story": "fcbg_desert_story_001"
+      },
+      "yaw_deg": 20.348,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 828,
+      "counts": {
+        "normal": {
+          "stages": 37,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 12
+        },
+        "hard": {
+          "stages": 29,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 5
+        },
+        "story": {
+          "stages": 6,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "key": "ch11",
+      "file": "chapters/ch11.json",
+      "sha256": "f26bc1a5f316f82d610b7dda2932ef09d7f1307b5a5aa66ef1def8fc601fd8e0",
+      "field_ids": {
+        "normal": "fcbg_desert_002",
+        "hard": "fcbg_desert_hard_002",
+        "story": "fcbg_desert_story_002"
+      },
+      "yaw_deg": 29.343,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 837,
+      "counts": {
+        "normal": {
+          "stages": 37,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 13
+        },
+        "hard": {
+          "stages": 29,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 5
+        },
+        "story": {
+          "stages": 6,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 12,
+      "key": "ch12",
+      "file": "chapters/ch12.json",
+      "sha256": "5ec7c38efa2ebc9fc40010b2812c20d08f88cf2c94a6072107ef38bcbb72819a",
+      "field_ids": {
+        "normal": "fcbg_greathole_001",
+        "hard": "fcbg_greathole_hard_001",
+        "story": "fcbg_greathole_story_001"
+      },
+      "yaw_deg": -23.4254,
+      "pitch_deg": 44.9999,
+      "fov_deg": 40.0,
+      "navi_triangles": 1067,
+      "counts": {
+        "normal": {
+          "stages": 38,
+          "doors": 1,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 13
+        },
+        "hard": {
+          "stages": 30,
+          "doors": 1,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 5
+        },
+        "story": {
+          "stages": 7,
+          "doors": 1,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 13,
+      "key": "ch13",
+      "file": "chapters/ch13.json",
+      "sha256": "8723508cdccbb5a0c81f2ab97678f32e13789fa002f576a919637e52496a1681",
+      "field_ids": {
+        "normal": "fcbg_desert_003",
+        "hard": "fcbg_desert_hard_003",
+        "story": "fcbg_desert_story_003"
+      },
+      "yaw_deg": -8.0248,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 508,
+      "counts": {
+        "normal": {
+          "stages": 39,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 31,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 8,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 14,
+      "key": "ch14",
+      "file": "chapters/ch14.json",
+      "sha256": "54f633b652978f84452f8f3bec09de6babe30b237f48ca10835a6cd053c5e414",
+      "field_ids": {
+        "normal": "fcbg_cityforest_005",
+        "hard": "fcbg_cityforest_hard_005",
+        "story": "fcbg_cityforest_story_005"
+      },
+      "yaw_deg": -10.481,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1141,
+      "counts": {
+        "normal": {
+          "stages": 45,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 37,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 7,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 15,
+      "key": "ch15",
+      "file": "chapters/ch15.json",
+      "sha256": "e0272a8065c3125225c8e01c79c540080720af1828a3819622356930691a250b",
+      "field_ids": {
+        "normal": "fcbg_cityforest_006",
+        "hard": "fcbg_cityforest_hard_006",
+        "story": "fcbg_cityforest_story_006"
+      },
+      "yaw_deg": 35.278,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1591,
+      "counts": {
+        "normal": {
+          "stages": 47,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 39,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 7,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 16,
+      "key": "ch16",
+      "file": "chapters/ch16.json",
+      "sha256": "3c822bdb77401e46db5d489131ceefd341dae1fd7a45a2ec17f769943297ec2c",
+      "field_ids": {
+        "normal": "fcbg_iceland_004",
+        "hard": "fcbg_iceland_hard_004",
+        "story": "fcbg_iceland_story_004"
+      },
+      "yaw_deg": -30.723,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1434,
+      "counts": {
+        "normal": {
+          "stages": 43,
+          "doors": 5,
+          "triggers": 4,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 35,
+          "doors": 5,
+          "triggers": 4,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 13,
+          "doors": 5,
+          "triggers": 4,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 17,
+      "key": "ch17",
+      "file": "chapters/ch17.json",
+      "sha256": "88ee52959a4ab47c3e3c3742baefe022b9ed0061055fcda13c7c3d3987f56ce2",
+      "field_ids": {
+        "normal": "fcbg_iceland_005",
+        "hard": "fcbg_iceland_hard_005",
+        "story": "fcbg_iceland_story_005"
+      },
+      "yaw_deg": 26.588,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 961,
+      "counts": {
+        "normal": {
+          "stages": 48,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 40,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 12,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 18,
+      "key": "ch18",
+      "file": "chapters/ch18.json",
+      "sha256": "00cf72960bcf825e6f7b9295c9d2a37bdeb120ca0464a5ece27a73a8c5353a52",
+      "field_ids": {
+        "normal": "fcbg_greathole_002",
+        "hard": "fcbg_greathole_hard_002",
+        "story": "fcbg_greathole_story_002"
+      },
+      "yaw_deg": -14.497,
+      "pitch_deg": 44.9999,
+      "fov_deg": 40.0,
+      "navi_triangles": 1226,
+      "counts": {
+        "normal": {
+          "stages": 50,
+          "doors": 3,
+          "triggers": 5,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 14
+        },
+        "hard": {
+          "stages": 42,
+          "doors": 3,
+          "triggers": 5,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 6
+        },
+        "story": {
+          "stages": 12,
+          "doors": 3,
+          "triggers": 5,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 19,
+      "key": "ch19",
+      "file": "chapters/ch19.json",
+      "sha256": "1ef4e69c0b0be99ced47be3c063f112a2e60f2569585c49f531ea6bda1fb8156",
+      "field_ids": {
+        "normal": "fcbg_wasteland_003",
+        "hard": "fcbg_wasteland_hard_003",
+        "story": "fcbg_wasteland_story_003"
+      },
+      "yaw_deg": -32.3828,
+      "pitch_deg": 45.0001,
+      "fov_deg": 40.0,
+      "navi_triangles": 1151,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 1,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 44,
+          "doors": 1,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 8,
+          "doors": 1,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 20,
+      "key": "ch20",
+      "file": "chapters/ch20.json",
+      "sha256": "622b7c16863e22ec1b4770a385bd925aadfa440633ae4d6ef27170f68f2f72d9",
+      "field_ids": {
+        "normal": "fcbg_desert_004",
+        "hard": "fcbg_desert_hard_004",
+        "story": "fcbg_desert_story_004"
+      },
+      "yaw_deg": 9.6811,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1722,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 14
+        },
+        "hard": {
+          "stages": 43,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 6
+        },
+        "story": {
+          "stages": 10,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 21,
+      "key": "ch21",
+      "file": "chapters/ch21.json",
+      "sha256": "c15af46a00f1ba18706215dc6f8be162fa8447e63b70a4beb462b9eb2082db63",
+      "field_ids": {
+        "normal": "fcbg_desert_005",
+        "hard": "fcbg_desert_hard_005",
+        "story": "fcbg_desert_story_005"
+      },
+      "yaw_deg": -50.5595,
+      "pitch_deg": 45.0001,
+      "fov_deg": 40.0,
+      "navi_triangles": 1259,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 44,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 10,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 22,
+      "key": "ch22",
+      "file": "chapters/ch22.json",
+      "sha256": "bf2d922b7c3a8076ae14c37cfe776357358b1325a95f6f9aa36687ef11995527",
+      "field_ids": {
+        "normal": "fcbg_arkcity_001",
+        "hard": "fcbg_arkcity_hard_001",
+        "story": "fcbg_arkcity_story_001"
+      },
+      "yaw_deg": 33.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1647,
+      "counts": {
+        "normal": {
+          "stages": 54,
+          "doors": 5,
+          "triggers": 5,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 45,
+          "doors": 5,
+          "triggers": 5,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 13,
+          "doors": 5,
+          "triggers": 5,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 23,
+      "key": "ch23",
+      "file": "chapters/ch23.json",
+      "sha256": "0957ce3965d9d6f0cb7c5b6cc22683eae1301f578dd2c39f523bcb71799e1633",
+      "field_ids": {
+        "normal": "fcbg_arkcity_002",
+        "hard": "fcbg_arkcity_hard_002",
+        "story": "fcbg_arkcity_story_002"
+      },
+      "yaw_deg": 33.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1594,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 44,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 11,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 24,
+      "key": "ch24",
+      "file": "chapters/ch24.json",
+      "sha256": "34f6d2d97ea3a25a23ba49f7cbcf7658ca3c2a1ec81de8f7ee5b90f3f37f44e0",
+      "field_ids": {
+        "normal": "fcbg_arkcity_003",
+        "hard": "fcbg_arkcity_hard_003",
+        "story": "fcbg_arkcity_story_003"
+      },
+      "yaw_deg": 48.807,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1538,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 6,
+          "triggers": 5,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 5,
+          "triggers": 4,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 14,
+          "doors": 6,
+          "triggers": 5,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 25,
+      "key": "ch25",
+      "file": "chapters/ch25.json",
+      "sha256": "0169f815401a57332ede4c6d7110df6248c8cd23d8715b0eacb800ad3e498769",
+      "field_ids": {
+        "normal": "fcbg_cityforest_007",
+        "hard": "fcbg_cityforest_hard_007",
+        "story": "fcbg_cityforest_story_007"
+      },
+      "yaw_deg": 28.9871,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1565,
+      "counts": {
+        "normal": {
+          "stages": 51,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 42,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 8,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 26,
+      "key": "ch26",
+      "file": "chapters/ch26.json",
+      "sha256": "9e84807e9ff529bae0337a66c4bcd686cdde76de08d433da7ef5c765437268cf",
+      "field_ids": {
+        "normal": "fcbg_desert_006",
+        "hard": "fcbg_desert_hard_006",
+        "story": "fcbg_desert_story_006"
+      },
+      "yaw_deg": 29.2082,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1526,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 44,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 8,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 27,
+      "key": "ch27",
+      "file": "chapters/ch27.json",
+      "sha256": "0a600d44c2e30a60abb56ffa32cee619e27c8c4a3903ca2284551eb896b0600f",
+      "field_ids": {
+        "normal": "fcbg_desertcrystal_001",
+        "hard": "fcbg_desertcrystal_hard_001",
+        "story": "fcbg_desertcrystal_story_001"
+      },
+      "yaw_deg": -22.8243,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1367,
+      "counts": {
+        "normal": {
+          "stages": 54,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 28,
+      "key": "ch28",
+      "file": "chapters/ch28.json",
+      "sha256": "e283143035ef7e5bd698e8ac948676a1e7488195213caea02085b23602b6df2d",
+      "field_ids": {
+        "normal": "fcbg_cityforestcrystal_001",
+        "hard": "fcbg_cityforestcrystal_hard_001",
+        "story": "fcbg_cityforestcrystal_story_001"
+      },
+      "yaw_deg": -12.268,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1590,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 9,
+          "triggers": 4,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 14
+        },
+        "hard": {
+          "stages": 45,
+          "doors": 9,
+          "triggers": 4,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 6
+        },
+        "story": {
+          "stages": 11,
+          "doors": 9,
+          "triggers": 4,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 29,
+      "key": "ch29",
+      "file": "chapters/ch29.json",
+      "sha256": "d315116324468eeb306d477441ace173fd33f67d5de9635431ef76dc3febec2c",
+      "field_ids": {
+        "normal": "fcbg_cityforestcrystal_002",
+        "hard": "fcbg_cityforestcrystal_hard_002",
+        "story": "fcbg_cityforestcrystal_story_002"
+      },
+      "yaw_deg": 18.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1531,
+      "counts": {
+        "normal": {
+          "stages": 44,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 44,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 30,
+      "key": "ch30",
+      "file": "chapters/ch30.json",
+      "sha256": "ba67b0350cc3826b1b60ef2ced0ef3e7dfcc11c81e311cc242374cec6643b0bc",
+      "field_ids": {
+        "normal": "fcbg_cityforestcrystal_003",
+        "hard": "fcbg_cityforestcrystal_hard_003",
+        "story": "fcbg_cityforestcrystal_story_003"
+      },
+      "yaw_deg": 19.5748,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1718,
+      "counts": {
+        "normal": {
+          "stages": 44,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 6,
+          "portal_sets": 3,
+          "items": 14
+        },
+        "hard": {
+          "stages": 44,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 6,
+          "portal_sets": 3,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 6,
+          "portal_sets": 3,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 31,
+      "key": "ch31",
+      "file": "chapters/ch31.json",
+      "sha256": "0d0674990efaa897aa115feb09c41bde460920a677ae0985a2a518ba77fac0e6",
+      "field_ids": {
+        "normal": "fcbg_cityforestcrystal_004",
+        "hard": "fcbg_cityforestcrystal_hard_004",
+        "story": "fcbg_cityforestcrystal_story_004"
+      },
+      "yaw_deg": 25.102,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1530,
+      "counts": {
+        "normal": {
+          "stages": 52,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 32,
+      "key": "ch32",
+      "file": "chapters/ch32.json",
+      "sha256": "7bfd034c7a09cf82663dd32a0352303b8a19a6d52c25b76c1f2eb590d5c8e180",
+      "field_ids": {
+        "normal": "fcbg_cityforestcrystal_005",
+        "hard": "fcbg_cityforestcrystal_hard_005",
+        "story": "fcbg_cityforestcrystal_story_005"
+      },
+      "yaw_deg": 25.1023,
+      "pitch_deg": 45.0001,
+      "fov_deg": 40.0,
+      "navi_triangles": 1942,
+      "counts": {
+        "normal": {
+          "stages": 54,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 14
+        },
+        "hard": {
+          "stages": 47,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 33,
+      "key": "ch33",
+      "file": "chapters/ch33.json",
+      "sha256": "d874d4795d14c38b67282ef8d8a0c9d8a79e7c5b1a854ac9bdd32971054f35c4",
+      "field_ids": {
+        "normal": "fcbg_cityforestcrystal_006",
+        "hard": "fcbg_cityforestcrystal_hard_006",
+        "story": "fcbg_cityforestcrystal_story_006"
+      },
+      "yaw_deg": -8.25,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1248,
+      "counts": {
+        "normal": {
+          "stages": 44,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 17
+        },
+        "hard": {
+          "stages": 44,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 10,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 34,
+      "key": "ch34",
+      "file": "chapters/ch34.json",
+      "sha256": "53075b60d450c21120e31a4c9ae67637381d035e9003fe35ea2f8420b91ac988",
+      "field_ids": {
+        "normal": "fcbg_cityforestcrystal_007",
+        "hard": "fcbg_cityforestcrystal_hard_007",
+        "story": "fcbg_cityforestcrystal_story_007"
+      },
+      "yaw_deg": -10.2774,
+      "pitch_deg": 45.0001,
+      "fov_deg": 40.0,
+      "navi_triangles": 1837,
+      "counts": {
+        "normal": {
+          "stages": 48,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 19
+        },
+        "hard": {
+          "stages": 48,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 7
+        },
+        "story": {
+          "stages": 9,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 35,
+      "key": "ch35",
+      "file": "chapters/ch35.json",
+      "sha256": "9162d86e0fe5bb3676f4057e1bc2da201d004c2a3e870f81d289b0039a89ed21",
+      "field_ids": {
+        "normal": "fcbg_swamplandjungle_001",
+        "hard": "fcbg_swamplandjungle_hard_001",
+        "story": "fcbg_swamplandjungle_story_001"
+      },
+      "yaw_deg": 35.1874,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 2174,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 5,
+          "triggers": 5,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 5,
+          "triggers": 5,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 5,
+          "triggers": 5,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 36,
+      "key": "ch36",
+      "file": "chapters/ch36.json",
+      "sha256": "4947a5b6f35a3285480dd6bfb4007c31e38874033d0aeff56f6dd7c6baaf4959",
+      "field_ids": {
+        "normal": "fcbg_swamplandjungle_002",
+        "hard": "fcbg_swamplandjungle_hard_002",
+        "story": "fcbg_swamplandjungle_story_002"
+      },
+      "yaw_deg": -10.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1441,
+      "counts": {
+        "normal": {
+          "stages": 47,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 47,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 37,
+      "key": "ch37",
+      "file": "chapters/ch37.json",
+      "sha256": "27d94def8b5754461fae1508c813e38c9306d14fefb95358d3cd9937612ba025",
+      "field_ids": {
+        "normal": "fcbg_swamplandjungle_003",
+        "hard": "fcbg_swamplandjungle_hard_003",
+        "story": "fcbg_swamplandjungle_story_003"
+      },
+      "yaw_deg": 36.9,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1383,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 8,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 38,
+      "key": "ch38",
+      "file": "chapters/ch38.json",
+      "sha256": "d572a7f3f19616c5f6c436eeeef1d228f37ee942bb82d8ae3cb874080a0912ad",
+      "field_ids": {
+        "normal": "fcbg_swamplandjungle_004",
+        "hard": "fcbg_swamplandjungle_hard_004",
+        "story": "fcbg_swamplandjungle_story_004"
+      },
+      "yaw_deg": -20.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1856,
+      "counts": {
+        "normal": {
+          "stages": 47,
+          "doors": 4,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 47,
+          "doors": 4,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 4,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 39,
+      "key": "ch39",
+      "file": "chapters/ch39.json",
+      "sha256": "3092a29d51ca4edcb9b00b3d86c985a8b6d25facc91c826cde7cd77f2380f4fb",
+      "field_ids": {
+        "normal": "fcbg_motherwhalefield_001",
+        "hard": "fcbg_motherwhalefield_hard_001",
+        "story": "fcbg_motherwhalefield_story_001"
+      },
+      "yaw_deg": 32.4648,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 712,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 11,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 40,
+      "key": "ch40",
+      "file": "chapters/ch40.json",
+      "sha256": "344499d7ef54ebe173673493e063dbe7d9d047efd1296bdc397959b4a695dd52",
+      "field_ids": {
+        "normal": "fcbg_motherwhalefield_002",
+        "hard": "fcbg_motherwhalefield_hard_002",
+        "story": "fcbg_motherwhalefield_story_002"
+      },
+      "yaw_deg": 18.5,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 648,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 6
+        },
+        "story": {
+          "stages": 11,
+          "doors": 0,
+          "triggers": 0,
+          "portals": 4,
+          "portal_sets": 2,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 41,
+      "key": "ch41",
+      "file": "chapters/ch41.json",
+      "sha256": "07949556acf9204670195d21adaa3e9f9a1c05cc2aa821f57c40926f8e62815a",
+      "field_ids": {
+        "normal": "fcbg_whitearkcity_001",
+        "hard": "fcbg_whitearkcity_hard_001",
+        "story": "fcbg_whitearkcity_story_001"
+      },
+      "yaw_deg": -43.35,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 859,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 9,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 42,
+      "key": "ch42",
+      "file": "chapters/ch42.json",
+      "sha256": "e805ca34cae412f207989bf685dba028ca3e6d3404f3db97705a162578fdb5ef",
+      "field_ids": {
+        "normal": "fcbg_whitearkcity_002",
+        "hard": "fcbg_whitearkcity_hard_002",
+        "story": "fcbg_whitearkcity_story_002"
+      },
+      "yaw_deg": -27.027,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1307,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 7,
+          "doors": 4,
+          "triggers": 4,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 43,
+      "key": "ch43",
+      "file": "chapters/ch43.json",
+      "sha256": "c323be42ffe51c311838639a8e459c2b0084d38d4cae37a9cf3ff5e981a21b8f",
+      "field_ids": {
+        "normal": "fcbg_simarkout_001",
+        "hard": "fcbg_simarkout_hard_001",
+        "story": "fcbg_simarkout_story_001"
+      },
+      "yaw_deg": 29.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1345,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 4,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 4,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 15,
+          "doors": 4,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 44,
+      "key": "ch44",
+      "file": "chapters/ch44.json",
+      "sha256": "b30cbe7ba1b05d170982c29e39d7b8cc1b6bd167512a68b06e5704d054ca11d8",
+      "field_ids": {
+        "normal": "fcbg_neareden_001",
+        "hard": "fcbg_neareden_hard_001",
+        "story": "fcbg_neareden_story_001"
+      },
+      "yaw_deg": -43.35,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1328,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 8,
+          "doors": 3,
+          "triggers": 3,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 45,
+      "key": "ch45",
+      "file": "chapters/ch45.json",
+      "sha256": "382ed4777bdfd9522da0c493dfddc6072d90479139b38d0e287bf138b6d3f65f",
+      "field_ids": {
+        "normal": "fcbg_cityforest_008",
+        "hard": "fcbg_cityforest_hard_008",
+        "story": "fcbg_cityforest_story_008"
+      },
+      "yaw_deg": -21.626,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 638,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 11,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 46,
+      "key": "ch46",
+      "file": "chapters/ch46.json",
+      "sha256": "6aaef57504a2287a15e847dba4b2fde157c90fa62793d8280072d828c0c0598b",
+      "field_ids": {
+        "normal": "fcbg_cityforest_009",
+        "hard": "fcbg_cityforest_hard_009",
+        "story": "fcbg_cityforest_story_009"
+      },
+      "yaw_deg": -23.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 843,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 10,
+          "doors": 3,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 47,
+      "key": "ch47",
+      "file": "chapters/ch47.json",
+      "sha256": "e83260d0e240dc79b08dbe20c4f018f5c49a9414f9acf4883cc5e377cc4db629",
+      "field_ids": {
+        "normal": "fcbg_cityforest_010",
+        "hard": "fcbg_cityforest_hard_010",
+        "story": "fcbg_cityforest_story_010"
+      },
+      "yaw_deg": -23.8866,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1206,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 6,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 48,
+      "key": "ch48",
+      "file": "chapters/ch48.json",
+      "sha256": "786bcae9edf3b650f70f745bf7c606fa7f53ec291b4f966ae690408691717a95",
+      "field_ids": {
+        "normal": "fcbg_cityforest_011",
+        "hard": "fcbg_cityforest_hard_011",
+        "story": "fcbg_cityforest_story_011"
+      },
+      "yaw_deg": 30.1259,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1062,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 13
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 6
+        },
+        "story": {
+          "stages": 6,
+          "doors": 1,
+          "triggers": 1,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 49,
+      "key": "ch49",
+      "file": "chapters/ch49.json",
+      "sha256": "551ba16f5b2e58e05779e31a84c055f30bff4f1c501aac1e0cd65aa645e6749b",
+      "field_ids": {
+        "normal": "fcbg_cityforest_012",
+        "hard": "fcbg_cityforest_hard_012",
+        "story": "fcbg_cityforest_story_012"
+      },
+      "yaw_deg": -20.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1397,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 14
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 6
+        },
+        "story": {
+          "stages": 8,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 0,
+          "portal_sets": 0,
+          "items": 0
+        }
+      }
+    },
+    {
+      "chapter": 50,
+      "key": "ch50",
+      "file": "chapters/ch50.json",
+      "sha256": "9899e9ad19874a281667be7ba8690aa0a7067ecfa11c3d7b12caa66cc937e012",
+      "field_ids": {
+        "normal": "fcbg_cityforest_013",
+        "hard": "fcbg_cityforest_hard_013",
+        "story": "fcbg_cityforest_story_013"
+      },
+      "yaw_deg": 30.0,
+      "pitch_deg": 45.0,
+      "fov_deg": 40.0,
+      "navi_triangles": 1243,
+      "counts": {
+        "normal": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 20
+        },
+        "hard": {
+          "stages": 46,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 8
+        },
+        "story": {
+          "stages": 11,
+          "doors": 2,
+          "triggers": 2,
+          "portals": 2,
+          "portal_sets": 1,
+          "items": 0
+        }
+      }
+    }
+  ]
+}
