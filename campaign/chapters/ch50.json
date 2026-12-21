@@ -69,6 +69,8 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050001_name"
         },
         {
@@ -89,6 +91,8 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050002_name"
         },
         {
@@ -109,6 +113,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050003_name"
         },
         {
@@ -129,6 +135,8 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050004_name"
         },
         {
@@ -149,6 +157,8 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050005_name"
         },
         {
@@ -169,6 +179,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050006_name"
         },
         {
@@ -189,6 +201,8 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050007_name"
         },
         {
@@ -209,6 +223,8 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050008_name"
         },
         {
@@ -229,6 +245,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050009_name"
         },
         {
@@ -249,6 +267,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050009
+          ],
           "name_key": "Locale_Stage:6050010_name"
         },
         {
@@ -269,6 +291,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050009
+          ],
           "name_key": "Locale_Stage:6050011_name"
         },
         {
@@ -289,6 +315,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050009
+          ],
           "name_key": "Locale_Stage:6050012_name"
         },
         {
@@ -309,6 +339,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050009
+          ],
           "name_key": "Locale_Stage:6050013_name"
         },
         {
@@ -329,6 +363,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050009
+          ],
           "name_key": "Locale_Stage:6050014_name"
         },
         {
@@ -349,6 +387,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050009
+          ],
           "name_key": "Locale_Stage:6050015_name"
         },
         {
@@ -369,6 +411,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050016_name"
         },
         {
@@ -389,6 +435,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050017_name"
         },
         {
@@ -409,6 +459,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050018_name"
         },
         {
@@ -429,6 +483,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050019_name"
         },
         {
@@ -449,6 +507,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050020_name"
         },
         {
@@ -469,6 +531,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050021_name"
         },
         {
@@ -489,6 +555,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050022_name"
         },
         {
@@ -509,6 +579,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050023_name"
         },
         {
@@ -529,6 +603,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050024_name"
         },
         {
@@ -549,6 +627,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050015
+          ],
           "name_key": "Locale_Stage:6050025_name"
         },
         {
@@ -569,6 +651,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050025
+          ],
           "name_key": "Locale_Stage:6050026_name"
         },
         {
@@ -589,6 +675,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050025
+          ],
           "name_key": "Locale_Stage:6050027_name"
         },
         {
@@ -609,6 +699,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050025
+          ],
           "name_key": "Locale_Stage:6050028_name"
         },
         {
@@ -629,6 +723,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050025
+          ],
           "name_key": "Locale_Stage:6050029_name"
         },
         {
@@ -649,6 +747,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050025
+          ],
           "name_key": "Locale_Stage:6050030_name"
         },
         {
@@ -669,6 +771,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050025
+          ],
           "name_key": "Locale_Stage:6050031_name"
         },
         {
@@ -689,6 +795,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050032_name"
         },
         {
@@ -709,6 +819,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050033_name"
         },
         {
@@ -729,6 +843,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050034_name"
         },
         {
@@ -749,6 +867,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050035_name"
         },
         {
@@ -769,6 +891,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050036_name"
         },
         {
@@ -789,6 +915,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050037_name"
         },
         {
@@ -809,6 +939,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050038_name"
         },
         {
@@ -829,6 +963,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050039_name"
         },
         {
@@ -849,6 +987,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050040_name"
         },
         {
@@ -869,6 +1011,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050041_name"
         },
         {
@@ -889,6 +1035,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050042_name"
         },
         {
@@ -909,6 +1059,10 @@
           "group_id": 0,
           "quick_battle": true,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050031
+          ],
           "name_key": "Locale_Stage:6050043_name"
         },
         {
@@ -929,6 +1083,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050044_name"
         },
         {
@@ -949,6 +1105,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050022
+          ],
           "name_key": "Locale_Stage:6050045_name"
         },
         {
@@ -969,6 +1129,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6050041
+          ],
           "name_key": "Locale_Stage:6050046_name"
         }
       ],
@@ -1335,6 +1499,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050001_name"
         },
         {
@@ -1355,6 +1521,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050002_name"
         },
         {
@@ -1375,6 +1543,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050003_name"
         },
         {
@@ -1395,6 +1565,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050004_name"
         },
         {
@@ -1415,6 +1587,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050005_name"
         },
         {
@@ -1435,6 +1609,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050006_name"
         },
         {
@@ -1455,6 +1631,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050007_name"
         },
         {
@@ -1475,6 +1653,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050008_name"
         },
         {
@@ -1495,6 +1675,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050009_name"
         },
         {
@@ -1515,6 +1697,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050009
+          ],
           "name_key": "Locale_Stage:7050010_name"
         },
         {
@@ -1535,6 +1721,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050009
+          ],
           "name_key": "Locale_Stage:7050011_name"
         },
         {
@@ -1555,6 +1745,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050009
+          ],
           "name_key": "Locale_Stage:7050012_name"
         },
         {
@@ -1575,6 +1769,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050009
+          ],
           "name_key": "Locale_Stage:7050013_name"
         },
         {
@@ -1595,6 +1793,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050009
+          ],
           "name_key": "Locale_Stage:7050014_name"
         },
         {
@@ -1615,6 +1817,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050009
+          ],
           "name_key": "Locale_Stage:7050015_name"
         },
         {
@@ -1635,6 +1841,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050016_name"
         },
         {
@@ -1655,6 +1865,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050017_name"
         },
         {
@@ -1675,6 +1889,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050018_name"
         },
         {
@@ -1695,6 +1913,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050019_name"
         },
         {
@@ -1715,6 +1937,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050020_name"
         },
         {
@@ -1735,6 +1961,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050021_name"
         },
         {
@@ -1755,6 +1985,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050022_name"
         },
         {
@@ -1775,6 +2009,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050023_name"
         },
         {
@@ -1795,6 +2033,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050024_name"
         },
         {
@@ -1815,6 +2057,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050015
+          ],
           "name_key": "Locale_Stage:7050025_name"
         },
         {
@@ -1835,6 +2081,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050025
+          ],
           "name_key": "Locale_Stage:7050026_name"
         },
         {
@@ -1855,6 +2105,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050025
+          ],
           "name_key": "Locale_Stage:7050027_name"
         },
         {
@@ -1875,6 +2129,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050025
+          ],
           "name_key": "Locale_Stage:7050028_name"
         },
         {
@@ -1895,6 +2153,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050025
+          ],
           "name_key": "Locale_Stage:7050029_name"
         },
         {
@@ -1915,6 +2177,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050025
+          ],
           "name_key": "Locale_Stage:7050030_name"
         },
         {
@@ -1935,6 +2201,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050025
+          ],
           "name_key": "Locale_Stage:7050031_name"
         },
         {
@@ -1955,6 +2225,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050032_name"
         },
         {
@@ -1975,6 +2249,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050033_name"
         },
         {
@@ -1995,6 +2273,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050034_name"
         },
         {
@@ -2015,6 +2297,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050035_name"
         },
         {
@@ -2035,6 +2321,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050036_name"
         },
         {
@@ -2055,6 +2345,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050037_name"
         },
         {
@@ -2075,6 +2369,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050038_name"
         },
         {
@@ -2095,6 +2393,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050039_name"
         },
         {
@@ -2115,6 +2417,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050040_name"
         },
         {
@@ -2135,6 +2441,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050041_name"
         },
         {
@@ -2155,6 +2465,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050042_name"
         },
         {
@@ -2175,6 +2489,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050031
+          ],
           "name_key": "Locale_Stage:7050043_name"
         },
         {
@@ -2195,6 +2513,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:7050044_name"
         },
         {
@@ -2215,6 +2535,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050022
+          ],
           "name_key": "Locale_Stage:7050045_name"
         },
         {
@@ -2235,6 +2559,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7050041
+          ],
           "name_key": "Locale_Stage:7050046_name"
         }
       ],
@@ -2469,6 +2797,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050003_name"
         },
         {
@@ -2489,6 +2819,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050006_name"
         },
         {
@@ -2509,6 +2841,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050009_name"
         },
         {
@@ -2529,6 +2863,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            8050009
+          ],
           "name_key": "Locale_Stage:6050012_name"
         },
         {
@@ -2549,6 +2887,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            8050009
+          ],
           "name_key": "Locale_Stage:6050015_name"
         },
         {
@@ -2569,6 +2911,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            8050015
+          ],
           "name_key": "Locale_Stage:6050022_name"
         },
         {
@@ -2589,6 +2935,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            8050015
+          ],
           "name_key": "Locale_Stage:6050025_name"
         },
         {
@@ -2609,6 +2959,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            8050025
+          ],
           "name_key": "Locale_Stage:6050028_name"
         },
         {
@@ -2629,6 +2983,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            8050025
+          ],
           "name_key": "Locale_Stage:6050031_name"
         },
         {
@@ -2649,6 +3007,10 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            8050031
+          ],
           "name_key": "Locale_Stage:6050038_name"
         },
         {
@@ -2669,6 +3031,8 @@
           "group_id": 0,
           "quick_battle": false,
           "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
           "name_key": "Locale_Stage:6050044_name"
         }
       ],

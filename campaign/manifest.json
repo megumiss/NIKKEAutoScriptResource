@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "2026.12.20.1",
-  "generated_at": "2026-12-20T15:36:21+08:00",
+  "version": "2026.12.21.1",
+  "generated_at": "2026-12-21T17:06:00+08:00",
   "chapter_count": 51,
   "difficulties": [
     "normal",
@@ -104,7 +104,7 @@
       "chapter": 0,
       "key": "ch00",
       "file": "chapters/ch00.json",
-      "sha256": "85059c91185b8583cc8b6e813904024e03ac33eb2e0166af19a5a4c28a8622ab",
+      "sha256": "c525d413b2dfcb563db0000a010e640ab420b3b78067679ae78bd6390bf7d643",
       "field_ids": {
         "normal": "fcbg_cityforest_000",
         "hard": "fcbg_cityforest_hard_000",
@@ -145,7 +145,7 @@
       "chapter": 1,
       "key": "ch01",
       "file": "chapters/ch01.json",
-      "sha256": "1a53b0a21c04cb75bad3b2eb9d380aa0523b3d66d82e8fa95e6d5a5bb6da1e22",
+      "sha256": "12c1506748a26374b7a50be41ff12d7a8e32d99b9fa45e96a272972956bf6b33",
       "field_ids": {
         "normal": "fcbg_cityforest_003",
         "hard": "fcbg_cityforest_hard_003",
@@ -186,7 +186,7 @@
       "chapter": 2,
       "key": "ch02",
       "file": "chapters/ch02.json",
-      "sha256": "5d8d8e7cf1be810bea8cc4750f88248a2e5e98e532048c6c4008b8a61c75e52d",
+      "sha256": "181fb77028586d4bfba1dfe495452ef3d73ebf506708ea8123dfeac7551420f6",
       "field_ids": {
         "normal": "fcbg_cityforest_001",
         "hard": "fcbg_cityforest_hard_001",
@@ -227,7 +227,7 @@
       "chapter": 3,
       "key": "ch03",
       "file": "chapters/ch03.json",
-      "sha256": "7c1b63a0983834e3c40125a88c362c100635ee158e523806ddc42f921a956581",
+      "sha256": "0e5f46ee620f688b04076bb21f1f01ad7f4b4844b1e199829f57748459cd90f2",
       "field_ids": {
         "normal": "fcbg_cityforest_004",
         "hard": "fcbg_cityforest_hard_004",
@@ -268,7 +268,7 @@
       "chapter": 4,
       "key": "ch04",
       "file": "chapters/ch04.json",
-      "sha256": "da3b32a9b7b9dcea82057a8ff067393237238efff2eee432affda8591e624c44",
+      "sha256": "ec10eb5629c7956714287a4692c9e307338686fa321853dc5666d1d2f8ffba76",
       "field_ids": {
         "normal": "fcbg_cityforest_002",
         "hard": "fcbg_cityforest_hard_002",
@@ -309,7 +309,7 @@
       "chapter": 5,
       "key": "ch05",
       "file": "chapters/ch05.json",
-      "sha256": "ef8457c19a674f7fbceeee8859297ca93b9cd12c56b147828ff37c846e028e6f",
+      "sha256": "b9e3e11253f3ae324fe7181676804b4468a6b7390af730b1497dadcbc2895dc9",
       "field_ids": {
         "normal": "fcbg_iceland_001",
         "hard": "fcbg_iceland_hard_001",
@@ -350,7 +350,7 @@
       "chapter": 6,
       "key": "ch06",
       "file": "chapters/ch06.json",
-      "sha256": "5881fae5a578737acf85a73795c88baac841407f7759f0c78b7a29d4d9969546",
+      "sha256": "8ae6599f75c1bfc230c06e22759976054f5392c3efe7900cfc1e99a95b74de0f",
       "field_ids": {
         "normal": "fcbg_iceland_002",
         "hard": "fcbg_iceland_hard_002",
@@ -391,7 +391,7 @@
       "chapter": 7,
       "key": "ch07",
       "file": "chapters/ch07.json",
-      "sha256": "397fee5e838658fa547a840221b4cc0b602ec29066f09a60b938eb2ed34dc47e",
+      "sha256": "71c3424e823a565aaca341895b1d31dc23e45b14629aae72f2930fd8dbfdad49",
       "field_ids": {
         "normal": "fcbg_iceland_003",
         "hard": "fcbg_iceland_hard_003",
@@ -432,7 +432,7 @@
       "chapter": 8,
       "key": "ch08",
       "file": "chapters/ch08.json",
-      "sha256": "ed89fe896fb753280fc6428945a36329716ec3ea083a4e3ebaf9009775160030",
+      "sha256": "23f6adb42a36c0d7f4e4df2c489a8055adc0483a50b84275b249a9f64c1899ab",
       "field_ids": {
         "normal": "fcbg_wasteland_001",
         "hard": "fcbg_wasteland_hard_001",
@@ -473,7 +473,7 @@
       "chapter": 9,
       "key": "ch09",
       "file": "chapters/ch09.json",
-      "sha256": "6a32729ff5f63d7611f79d47b3dc2dd765282b60fb053a9f986b3ff11841a922",
+      "sha256": "62fe9978f35225a9480c3c6444fe8538ef435b2a9518aa3df0d38689d71537ec",
       "field_ids": {
         "normal": "fcbg_wasteland_002",
         "hard": "fcbg_wasteland_hard_002",
@@ -514,7 +514,7 @@
       "chapter": 10,
       "key": "ch10",
       "file": "chapters/ch10.json",
-      "sha256": "805b6a9fef6377731e0e9c3810f1e885202bf44abb618e1c602117abdfde555d",
+      "sha256": "a39b18eac3caa6620a5974ef97d2324bd5fbaddfe17b3d0d7b8ee0f1f398ebc8",
       "field_ids": {
         "normal": "fcbg_desert_001",
         "hard": "fcbg_desert_hard_001",
@@ -555,7 +555,7 @@
       "chapter": 11,
       "key": "ch11",
       "file": "chapters/ch11.json",
-      "sha256": "f26bc1a5f316f82d610b7dda2932ef09d7f1307b5a5aa66ef1def8fc601fd8e0",
+      "sha256": "cdb9bb30258fc0e08bb3cb333527bb3f06a83f28a04efeff3c536f6fa9724689",
       "field_ids": {
         "normal": "fcbg_desert_002",
         "hard": "fcbg_desert_hard_002",
@@ -596,7 +596,7 @@
       "chapter": 12,
       "key": "ch12",
       "file": "chapters/ch12.json",
-      "sha256": "5ec7c38efa2ebc9fc40010b2812c20d08f88cf2c94a6072107ef38bcbb72819a",
+      "sha256": "e09235f65ce4fa006519dfa9b4e642c8287a9b56f3df5d6310a977ba7b93bc96",
       "field_ids": {
         "normal": "fcbg_greathole_001",
         "hard": "fcbg_greathole_hard_001",
@@ -637,7 +637,7 @@
       "chapter": 13,
       "key": "ch13",
       "file": "chapters/ch13.json",
-      "sha256": "8723508cdccbb5a0c81f2ab97678f32e13789fa002f576a919637e52496a1681",
+      "sha256": "04a36314fbec030699ac28836281f7409b48cdc6b1e026257a8b9b173c2f37f2",
       "field_ids": {
         "normal": "fcbg_desert_003",
         "hard": "fcbg_desert_hard_003",
@@ -678,7 +678,7 @@
       "chapter": 14,
       "key": "ch14",
       "file": "chapters/ch14.json",
-      "sha256": "54f633b652978f84452f8f3bec09de6babe30b237f48ca10835a6cd053c5e414",
+      "sha256": "3d915ccd8d2cd68106b5fd09bfba70f751cb5e464445e0a03562c620be98a953",
       "field_ids": {
         "normal": "fcbg_cityforest_005",
         "hard": "fcbg_cityforest_hard_005",
@@ -719,7 +719,7 @@
       "chapter": 15,
       "key": "ch15",
       "file": "chapters/ch15.json",
-      "sha256": "e0272a8065c3125225c8e01c79c540080720af1828a3819622356930691a250b",
+      "sha256": "c8b173e6fb5e4c23418be7560032ea90fe80e41b6082a1db70cc731aecf9712d",
       "field_ids": {
         "normal": "fcbg_cityforest_006",
         "hard": "fcbg_cityforest_hard_006",
@@ -760,7 +760,7 @@
       "chapter": 16,
       "key": "ch16",
       "file": "chapters/ch16.json",
-      "sha256": "3c822bdb77401e46db5d489131ceefd341dae1fd7a45a2ec17f769943297ec2c",
+      "sha256": "3d48ce5dc4532e0f8a0dc408fd21121400b9782829977bce35f41d11d2de795e",
       "field_ids": {
         "normal": "fcbg_iceland_004",
         "hard": "fcbg_iceland_hard_004",
@@ -801,7 +801,7 @@
       "chapter": 17,
       "key": "ch17",
       "file": "chapters/ch17.json",
-      "sha256": "88ee52959a4ab47c3e3c3742baefe022b9ed0061055fcda13c7c3d3987f56ce2",
+      "sha256": "12c674710a70cec112b69588b61a611a0ff7527c0f2e08b6594fdee2274b09e0",
       "field_ids": {
         "normal": "fcbg_iceland_005",
         "hard": "fcbg_iceland_hard_005",
@@ -842,7 +842,7 @@
       "chapter": 18,
       "key": "ch18",
       "file": "chapters/ch18.json",
-      "sha256": "00cf72960bcf825e6f7b9295c9d2a37bdeb120ca0464a5ece27a73a8c5353a52",
+      "sha256": "c9075c351527b945c35282be025de2ac67b856ec98fffe81185a7441406e72d8",
       "field_ids": {
         "normal": "fcbg_greathole_002",
         "hard": "fcbg_greathole_hard_002",
@@ -883,7 +883,7 @@
       "chapter": 19,
       "key": "ch19",
       "file": "chapters/ch19.json",
-      "sha256": "1ef4e69c0b0be99ced47be3c063f112a2e60f2569585c49f531ea6bda1fb8156",
+      "sha256": "c62241d82314bffa496d32c206677053458f4d6f278e3a54884bef57c9074db3",
       "field_ids": {
         "normal": "fcbg_wasteland_003",
         "hard": "fcbg_wasteland_hard_003",
@@ -924,7 +924,7 @@
       "chapter": 20,
       "key": "ch20",
       "file": "chapters/ch20.json",
-      "sha256": "622b7c16863e22ec1b4770a385bd925aadfa440633ae4d6ef27170f68f2f72d9",
+      "sha256": "e8681ea344fc501c978124d2183b1a5171dcfbabfd51bdeb1c5d48bb0d06ab6d",
       "field_ids": {
         "normal": "fcbg_desert_004",
         "hard": "fcbg_desert_hard_004",
@@ -965,7 +965,7 @@
       "chapter": 21,
       "key": "ch21",
       "file": "chapters/ch21.json",
-      "sha256": "c15af46a00f1ba18706215dc6f8be162fa8447e63b70a4beb462b9eb2082db63",
+      "sha256": "aeb72ca46fdf890773e04184f12a0a65df275f8e006882c89a7f35f3eb9a6ae6",
       "field_ids": {
         "normal": "fcbg_desert_005",
         "hard": "fcbg_desert_hard_005",
@@ -1006,7 +1006,7 @@
       "chapter": 22,
       "key": "ch22",
       "file": "chapters/ch22.json",
-      "sha256": "bf2d922b7c3a8076ae14c37cfe776357358b1325a95f6f9aa36687ef11995527",
+      "sha256": "cfd9cc75c92456653ac795f9f0858aadb05361f184dab593f8dd734297772312",
       "field_ids": {
         "normal": "fcbg_arkcity_001",
         "hard": "fcbg_arkcity_hard_001",
@@ -1047,7 +1047,7 @@
       "chapter": 23,
       "key": "ch23",
       "file": "chapters/ch23.json",
-      "sha256": "0957ce3965d9d6f0cb7c5b6cc22683eae1301f578dd2c39f523bcb71799e1633",
+      "sha256": "262514d57f37a36bd2125e22be36e90ad2140e649e476dbf421b688c988f8a05",
       "field_ids": {
         "normal": "fcbg_arkcity_002",
         "hard": "fcbg_arkcity_hard_002",
@@ -1088,7 +1088,7 @@
       "chapter": 24,
       "key": "ch24",
       "file": "chapters/ch24.json",
-      "sha256": "34f6d2d97ea3a25a23ba49f7cbcf7658ca3c2a1ec81de8f7ee5b90f3f37f44e0",
+      "sha256": "255849e5fe4366b3eb4431c30e2b37f33a5e18f23b713def75cef700e0323e7c",
       "field_ids": {
         "normal": "fcbg_arkcity_003",
         "hard": "fcbg_arkcity_hard_003",
@@ -1129,7 +1129,7 @@
       "chapter": 25,
       "key": "ch25",
       "file": "chapters/ch25.json",
-      "sha256": "0169f815401a57332ede4c6d7110df6248c8cd23d8715b0eacb800ad3e498769",
+      "sha256": "250ad56fa4396add353f59cafd16fcbea87431b96f30fa6acd441309c13a2bee",
       "field_ids": {
         "normal": "fcbg_cityforest_007",
         "hard": "fcbg_cityforest_hard_007",
@@ -1170,7 +1170,7 @@
       "chapter": 26,
       "key": "ch26",
       "file": "chapters/ch26.json",
-      "sha256": "9e84807e9ff529bae0337a66c4bcd686cdde76de08d433da7ef5c765437268cf",
+      "sha256": "25db71b4a0b84e30c17b95f2994c409e0430598a8f01affb9aa618cb2b9a2c97",
       "field_ids": {
         "normal": "fcbg_desert_006",
         "hard": "fcbg_desert_hard_006",
@@ -1211,7 +1211,7 @@
       "chapter": 27,
       "key": "ch27",
       "file": "chapters/ch27.json",
-      "sha256": "0a600d44c2e30a60abb56ffa32cee619e27c8c4a3903ca2284551eb896b0600f",
+      "sha256": "c50cc5464b2ddacd29ad7f3a41f1af249c847a09959cbffb170305b75c9780e6",
       "field_ids": {
         "normal": "fcbg_desertcrystal_001",
         "hard": "fcbg_desertcrystal_hard_001",
@@ -1252,7 +1252,7 @@
       "chapter": 28,
       "key": "ch28",
       "file": "chapters/ch28.json",
-      "sha256": "e283143035ef7e5bd698e8ac948676a1e7488195213caea02085b23602b6df2d",
+      "sha256": "16e2ff81fa7ca0a75719205c41e1f85751bdfa986d1e6e01f3f6c2c7661d31bb",
       "field_ids": {
         "normal": "fcbg_cityforestcrystal_001",
         "hard": "fcbg_cityforestcrystal_hard_001",
@@ -1293,7 +1293,7 @@
       "chapter": 29,
       "key": "ch29",
       "file": "chapters/ch29.json",
-      "sha256": "d315116324468eeb306d477441ace173fd33f67d5de9635431ef76dc3febec2c",
+      "sha256": "c32a2343dfdb8633216c966526132f75e9acd5821fba580d506a7207165237d7",
       "field_ids": {
         "normal": "fcbg_cityforestcrystal_002",
         "hard": "fcbg_cityforestcrystal_hard_002",
@@ -1334,7 +1334,7 @@
       "chapter": 30,
       "key": "ch30",
       "file": "chapters/ch30.json",
-      "sha256": "ba67b0350cc3826b1b60ef2ced0ef3e7dfcc11c81e311cc242374cec6643b0bc",
+      "sha256": "dcc42cc75028bcd769a70dab6feb0d9e178947b52c095b2f77421b8184859ffe",
       "field_ids": {
         "normal": "fcbg_cityforestcrystal_003",
         "hard": "fcbg_cityforestcrystal_hard_003",
@@ -1375,7 +1375,7 @@
       "chapter": 31,
       "key": "ch31",
       "file": "chapters/ch31.json",
-      "sha256": "0d0674990efaa897aa115feb09c41bde460920a677ae0985a2a518ba77fac0e6",
+      "sha256": "d1a16c3f388fcea946d2bd47ee129b2a0441abea336bbd92bfb934208150dab4",
       "field_ids": {
         "normal": "fcbg_cityforestcrystal_004",
         "hard": "fcbg_cityforestcrystal_hard_004",
@@ -1416,7 +1416,7 @@
       "chapter": 32,
       "key": "ch32",
       "file": "chapters/ch32.json",
-      "sha256": "7bfd034c7a09cf82663dd32a0352303b8a19a6d52c25b76c1f2eb590d5c8e180",
+      "sha256": "0560934919118661402f54b2ab4f3231655564b33b107733f8000ce6f9be862e",
       "field_ids": {
         "normal": "fcbg_cityforestcrystal_005",
         "hard": "fcbg_cityforestcrystal_hard_005",
@@ -1457,7 +1457,7 @@
       "chapter": 33,
       "key": "ch33",
       "file": "chapters/ch33.json",
-      "sha256": "d874d4795d14c38b67282ef8d8a0c9d8a79e7c5b1a854ac9bdd32971054f35c4",
+      "sha256": "27cf396d45fa78ee958391185b56a758c6b13a09d78fc14c0bf2b7194e712e0c",
       "field_ids": {
         "normal": "fcbg_cityforestcrystal_006",
         "hard": "fcbg_cityforestcrystal_hard_006",
@@ -1498,7 +1498,7 @@
       "chapter": 34,
       "key": "ch34",
       "file": "chapters/ch34.json",
-      "sha256": "53075b60d450c21120e31a4c9ae67637381d035e9003fe35ea2f8420b91ac988",
+      "sha256": "d4b8243b1ee3f580cba4bb49830299e707494e0ab390c3af72d9dccd5504e169",
       "field_ids": {
         "normal": "fcbg_cityforestcrystal_007",
         "hard": "fcbg_cityforestcrystal_hard_007",
@@ -1539,7 +1539,7 @@
       "chapter": 35,
       "key": "ch35",
       "file": "chapters/ch35.json",
-      "sha256": "9162d86e0fe5bb3676f4057e1bc2da201d004c2a3e870f81d289b0039a89ed21",
+      "sha256": "f6cf313f06607c2c34003bc594d7829f90fc7f7b5f51cdc28f7a06a24461c14f",
       "field_ids": {
         "normal": "fcbg_swamplandjungle_001",
         "hard": "fcbg_swamplandjungle_hard_001",
@@ -1580,7 +1580,7 @@
       "chapter": 36,
       "key": "ch36",
       "file": "chapters/ch36.json",
-      "sha256": "4947a5b6f35a3285480dd6bfb4007c31e38874033d0aeff56f6dd7c6baaf4959",
+      "sha256": "a5b663982fd4038e016e5e7f19eefb75c3ddbf832f98d89166b1fa46397751b3",
       "field_ids": {
         "normal": "fcbg_swamplandjungle_002",
         "hard": "fcbg_swamplandjungle_hard_002",
@@ -1621,7 +1621,7 @@
       "chapter": 37,
       "key": "ch37",
       "file": "chapters/ch37.json",
-      "sha256": "27d94def8b5754461fae1508c813e38c9306d14fefb95358d3cd9937612ba025",
+      "sha256": "6c96114caa7d8f04453af8b8086b0e04ed6503ebc68867ab572f09c8681b7245",
       "field_ids": {
         "normal": "fcbg_swamplandjungle_003",
         "hard": "fcbg_swamplandjungle_hard_003",
@@ -1662,7 +1662,7 @@
       "chapter": 38,
       "key": "ch38",
       "file": "chapters/ch38.json",
-      "sha256": "d572a7f3f19616c5f6c436eeeef1d228f37ee942bb82d8ae3cb874080a0912ad",
+      "sha256": "f33ddea3f17579cfa3ea654fe441e6c711c113b0ca4f38723b9ed3ce45ba70d6",
       "field_ids": {
         "normal": "fcbg_swamplandjungle_004",
         "hard": "fcbg_swamplandjungle_hard_004",
@@ -1703,7 +1703,7 @@
       "chapter": 39,
       "key": "ch39",
       "file": "chapters/ch39.json",
-      "sha256": "3092a29d51ca4edcb9b00b3d86c985a8b6d25facc91c826cde7cd77f2380f4fb",
+      "sha256": "5c4ea9e6bc77e4ede9cf6d0d4916d2101ea18b94bc4c936847a8c8df36dffbf5",
       "field_ids": {
         "normal": "fcbg_motherwhalefield_001",
         "hard": "fcbg_motherwhalefield_hard_001",
@@ -1744,7 +1744,7 @@
       "chapter": 40,
       "key": "ch40",
       "file": "chapters/ch40.json",
-      "sha256": "344499d7ef54ebe173673493e063dbe7d9d047efd1296bdc397959b4a695dd52",
+      "sha256": "131c907fd0ec6ac2685330ddcbeea198ab418fe30c3e6a168bcea72d95d2c906",
       "field_ids": {
         "normal": "fcbg_motherwhalefield_002",
         "hard": "fcbg_motherwhalefield_hard_002",
@@ -1785,7 +1785,7 @@
       "chapter": 41,
       "key": "ch41",
       "file": "chapters/ch41.json",
-      "sha256": "07949556acf9204670195d21adaa3e9f9a1c05cc2aa821f57c40926f8e62815a",
+      "sha256": "936bf0018dadd66e5db5d40ae23f8e9003c15ebc80ae00d64280f4b0c87b45c4",
       "field_ids": {
         "normal": "fcbg_whitearkcity_001",
         "hard": "fcbg_whitearkcity_hard_001",
@@ -1826,7 +1826,7 @@
       "chapter": 42,
       "key": "ch42",
       "file": "chapters/ch42.json",
-      "sha256": "e805ca34cae412f207989bf685dba028ca3e6d3404f3db97705a162578fdb5ef",
+      "sha256": "4196708a1549fb7552449d7ac57a7f01832c706379e630774a50b84a30cf24ba",
       "field_ids": {
         "normal": "fcbg_whitearkcity_002",
         "hard": "fcbg_whitearkcity_hard_002",
@@ -1867,7 +1867,7 @@
       "chapter": 43,
       "key": "ch43",
       "file": "chapters/ch43.json",
-      "sha256": "c323be42ffe51c311838639a8e459c2b0084d38d4cae37a9cf3ff5e981a21b8f",
+      "sha256": "2fb8fb998a7c991235878121aea5460163f14ea20416b93aea7352008af7cfa4",
       "field_ids": {
         "normal": "fcbg_simarkout_001",
         "hard": "fcbg_simarkout_hard_001",
@@ -1908,7 +1908,7 @@
       "chapter": 44,
       "key": "ch44",
       "file": "chapters/ch44.json",
-      "sha256": "b30cbe7ba1b05d170982c29e39d7b8cc1b6bd167512a68b06e5704d054ca11d8",
+      "sha256": "15e841ef819398e829b8d90cf42835859e02104f8a17736fd0faa1608b87d91c",
       "field_ids": {
         "normal": "fcbg_neareden_001",
         "hard": "fcbg_neareden_hard_001",
@@ -1949,7 +1949,7 @@
       "chapter": 45,
       "key": "ch45",
       "file": "chapters/ch45.json",
-      "sha256": "382ed4777bdfd9522da0c493dfddc6072d90479139b38d0e287bf138b6d3f65f",
+      "sha256": "340eb25d0d51e7ad8bc11297bd837e7f920f11c4bf2b5fa2eab9732c9ccb9dd6",
       "field_ids": {
         "normal": "fcbg_cityforest_008",
         "hard": "fcbg_cityforest_hard_008",
@@ -1990,7 +1990,7 @@
       "chapter": 46,
       "key": "ch46",
       "file": "chapters/ch46.json",
-      "sha256": "6aaef57504a2287a15e847dba4b2fde157c90fa62793d8280072d828c0c0598b",
+      "sha256": "117e1173842334138ffba732d99b493e5be6d52064f99d322f65f85731bf8882",
       "field_ids": {
         "normal": "fcbg_cityforest_009",
         "hard": "fcbg_cityforest_hard_009",
@@ -2031,7 +2031,7 @@
       "chapter": 47,
       "key": "ch47",
       "file": "chapters/ch47.json",
-      "sha256": "e83260d0e240dc79b08dbe20c4f018f5c49a9414f9acf4883cc5e377cc4db629",
+      "sha256": "c7e9f6e7aa01aaf19ec760b6b3bcd87ec834266fed7cd93a17f8bf8cf0b0176a",
       "field_ids": {
         "normal": "fcbg_cityforest_010",
         "hard": "fcbg_cityforest_hard_010",
@@ -2072,7 +2072,7 @@
       "chapter": 48,
       "key": "ch48",
       "file": "chapters/ch48.json",
-      "sha256": "786bcae9edf3b650f70f745bf7c606fa7f53ec291b4f966ae690408691717a95",
+      "sha256": "507381f0dd3fb206672719e8c0d04440701fd1d9e1c2785521536bc11bf1b85c",
       "field_ids": {
         "normal": "fcbg_cityforest_011",
         "hard": "fcbg_cityforest_hard_011",
@@ -2113,7 +2113,7 @@
       "chapter": 49,
       "key": "ch49",
       "file": "chapters/ch49.json",
-      "sha256": "551ba16f5b2e58e05779e31a84c055f30bff4f1c501aac1e0cd65aa645e6749b",
+      "sha256": "4d8ab502d9328efcfb4f582d957f29a157549333cf5a708a1c3d418d7b381b21",
       "field_ids": {
         "normal": "fcbg_cityforest_012",
         "hard": "fcbg_cityforest_hard_012",
@@ -2154,7 +2154,7 @@
       "chapter": 50,
       "key": "ch50",
       "file": "chapters/ch50.json",
-      "sha256": "9899e9ad19874a281667be7ba8690aa0a7067ecfa11c3d7b12caa66cc937e012",
+      "sha256": "52b397ac9399122e75d36c010b63ce45c1e7cfbf0b92536a08ba0ec9e55d9264",
       "field_ids": {
         "normal": "fcbg_cityforest_013",
         "hard": "fcbg_cityforest_hard_013",
@@ -2193,5 +2193,5 @@
     }
   ],
   "routes_file": "routes.json",
-  "routes_sha256": "80f47fb19a31bb248c471d5380b81486b1a05452e436834a533738a4cac1a24b"
+  "routes_sha256": "e7dfa405c272886c4640a86150e421c61b1a184f7bcb2cb798763708b3b4d7fa"
 }
