@@ -8,7 +8,7 @@ NKAS 在「部署配置（`config/deploy.yaml` → `Deploy.Git.ResourceRepositor
 | 路径 | 内容 |
 | --- | --- |
 | `version.json` | 整体版本、更新时间，以及各类数据的版本与说明 |
-| `campaign/` | 全 51 章 3D 导航网格（`navi.npz`）、相机参数、普通/困难关卡与机关真值（`chapters/ch00.json`–`ch50.json`）及 SHA-256 清单（`manifest.json`） |
+| `campaign/` | 全 51 章 3D 导航网格（`navi.npz`）、相机参数、普通/困难关卡与机关真值（`chapters/ch00.json`–`ch50.json`）、静态推算路线（`routes.json`）及 SHA-256 清单（`manifest.json`） |
 | `models/campaign/` | 自动推图场景、缩略小地图、展开小地图三个 ONNX 模型，及 `bundle.json` 和角色元数据；必须成套分发 |
 | `lost-sector/` | 迷失地区 48 关攻略目录（`catalog.json`）、逐关数据（`sectors/`、`scenes/`）、渲染底图（`maps/`、`props/`、`previews/`）、动态图集（`crates/`、`rocks/`、`objects/`）与图标贴图（`icons/`、`sprites/`） |
 

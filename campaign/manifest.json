@@ -2191,5 +2191,7 @@
         }
       }
     }
-  ]
+  ],
+  "routes_file": "routes.json",
+  "routes_sha256": "80f47fb19a31bb248c471d5380b81486b1a05452e436834a533738a4cac1a24b"
 }
