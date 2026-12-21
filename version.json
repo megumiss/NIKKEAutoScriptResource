@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "2026.11.29.2",
-  "updated_at": "2026-11-29T22:17:11+08:00",
+  "version": "2026.12.21.2",
+  "updated_at": "2026-12-21T09:18:14+08:00",
   "components": {
     "maps": {
       "path": "maps",
@@ -20,6 +20,12 @@
       ],
       "description": "自动推图三角色 ONNX 模型及同版本元数据，加载时校验契约与 SHA-256",
       "bundle_version": "v10-specialists"
+    },
+    "lost-sector": {
+      "path": "lost-sector",
+      "version": "2026.12.21.2",
+      "levels": 48,
+      "description": "迷失地区 48 关本地求解攻略、场景元数据、地图底图与图标资源"
     }
   }
 }

@@ -1,7 +1,7 @@
 # NIKKEAutoScript Resource
 
 NIKKEAutoScript（NKAS）运行时按需同步的资源仓库，与主项目分开发布，不随主项目更新。
-NKAS 在「部署设置 → Resource → ResourceRepository」读取本仓库地址，打开自动主线功能时检查并同步到 `./data/resources`。
+NKAS 在「部署配置（`config/deploy.yaml` → `Deploy.Git.ResourceRepository`）」保存本仓库地址，并在侧边栏「系统 → 资源」页展示、切换与同步到 `./data/resources`（Git 源支持按模块稀疏下载与卸载，Mirror酱按统一全量 / 增量包同步）。
 
 ## 目录
 
@@ -10,6 +10,7 @@ NKAS 在「部署设置 → Resource → ResourceRepository」读取本仓库地
 | `version.json` | 整体版本、更新时间，以及各类数据的版本与说明 |
 | `models/campaign/` | 自动推图场景、缩略小地图、展开小地图三个 ONNX 模型，及 `bundle.json` 和角色元数据；必须成套分发 |
 | `maps/chapter_XX/` | 章节地图运行包：`map.png`、`map.json`、`annotations.json`、`connectivity.json`；附 `source/map_data.npz` 道路概率缓存与地图投影数据 |
+| `lost-sector/` | 迷失地区 48 关攻略目录（`catalog.json`）、逐关数据（`sectors/`、`scenes/`）、渲染底图（`maps/`、`props/`、`previews/`）、动态图集（`crates/`、`rocks/`、`objects/`）与图标贴图（`icons/`、`sprites/`） |
 
 模型文件与元数据保持原始字节，模型 SHA-256 记录在对应角色 JSON 中；更新模型须同步版本绑定。
 
