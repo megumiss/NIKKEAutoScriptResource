@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "version": "2026.12.21.3",
-  "updated_at": "2026-12-21T09:18:14+08:00",
+  "version": "2026.12.23.1",
+  "updated_at": "2026-12-23T16:47:50+08:00",
   "components": {
     "campaign": {
       "path": "campaign",
-      "version": "2026.12.20.1",
+      "version": "2026.12.22.1",
       "chapters": 51,
       "description": "全 51 章 3D 导航网格 (bg_navi)、相机参数与普通/困难实体真值数据包"
     },
@@ -22,7 +22,7 @@
     },
     "lost-sector": {
       "path": "lost-sector",
-      "version": "2026.12.21.2",
+      "version": "2026.12.22.1",
       "levels": 48,
       "description": "迷失地区 48 关本地求解攻略、场景元数据、地图底图与图标资源"
     }

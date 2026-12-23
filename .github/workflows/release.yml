@@ -20,7 +20,7 @@ jobs:
       - name: Pack Resources
         env:
           VERSION: ${{ steps.version.outputs.version }}
-        run: zip -r -9 "NKAS_Resource_v${VERSION}.zip" maps models version.json README.md
+        run: zip -r -9 "NKAS_Resource_v${VERSION}.zip" campaign lost-sector models version.json README.md
 
       - name: Create Release and Upload
         uses: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844  # v1
