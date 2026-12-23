@@ -1,14 +1,13 @@
 {
   "schema_version": 1,
-  "version": "2026.11.29.2",
-  "updated_at": "2026-11-29T22:17:11+08:00",
+  "version": "2026.12.21.3",
+  "updated_at": "2026-12-21T09:18:14+08:00",
   "components": {
-    "maps": {
-      "path": "maps",
-      "version": "2026.11.29.2",
-      "chapters": 50,
-      "layered_chapters": [],
-      "description": "章节地图运行包，普通与困难共用底图；附道路概率缓存和地图投影数据"
+    "campaign": {
+      "path": "campaign",
+      "version": "2026.12.20.1",
+      "chapters": 51,
+      "description": "全 51 章 3D 导航网格 (bg_navi)、相机参数与普通/困难实体真值数据包"
     },
     "models": {
       "path": "models/campaign",
@@ -20,6 +19,12 @@
       ],
       "description": "自动推图三角色 ONNX 模型及同版本元数据，加载时校验契约与 SHA-256",
       "bundle_version": "v10-specialists"
+    },
+    "lost-sector": {
+      "path": "lost-sector",
+      "version": "2026.12.21.2",
+      "levels": 48,
+      "description": "迷失地区 48 关本地求解攻略、场景元数据、地图底图与图标资源"
     }
   }
 }

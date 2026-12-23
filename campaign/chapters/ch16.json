@@ -1,0 +1,2888 @@
+{
+  "schema_version": 1,
+  "chapter": 16,
+  "key": "ch16",
+  "name_key": "Locale_Stage:chapter_name_16",
+  "field_ids": {
+    "normal": "fcbg_iceland_004",
+    "hard": "fcbg_iceland_hard_004",
+    "story": "fcbg_iceland_story_004"
+  },
+  "camera": {
+    "position_id": "5e98b636-f387-4515-bfec-05d5d7ae89e5",
+    "initial_pos": [
+      74.0,
+      45.0,
+      -87.1
+    ],
+    "yaw_deg": -30.723,
+    "pitch_deg": 45.0,
+    "fov_deg": 40.0,
+    "zoom_min": 39.0,
+    "zoom_max": 72.0,
+    "default_dist": 62.709
+  },
+  "navi": {
+    "triangles": 1434,
+    "min_xyz": [
+      -58.4508,
+      0.0336,
+      -69.5144
+    ],
+    "max_xyz": [
+      63.5264,
+      4.304,
+      82.033
+    ],
+    "median_y": 0.6582
+  },
+  "difficulties": {
+    "normal": {
+      "field_id": "fcbg_iceland_004",
+      "squad_spawners": [
+        {
+          "game_object": "SquadSpawner",
+          "position_id": "b4eee62a-066c-4e37-a4d5-e14265e82d69",
+          "pos": [
+            54.17,
+            0.77,
+            -54.56
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "game_object": "M-16-1_St",
+          "position_id": "af753834-baff-4275-9d40-ec76f68d74c9",
+          "pos": [
+            52.44,
+            0.686,
+            -44.04
+          ],
+          "stage_id": 6016001,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016001,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016001_name"
+        },
+        {
+          "game_object": "M-16-2_St",
+          "position_id": "40ab37f1-5da8-4780-aebd-99a6f4f03174",
+          "pos": [
+            47.48,
+            0.71,
+            -31.98
+          ],
+          "stage_id": 6016002,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016002,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016002_name"
+        },
+        {
+          "game_object": "M-16-3_St",
+          "position_id": "e8e0c274-a51e-4252-98d5-61dea4f9cd1c",
+          "pos": [
+            21.3,
+            0.12,
+            16.54
+          ],
+          "stage_id": 6016003,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016003,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016003_name"
+        },
+        {
+          "game_object": "M-16-4",
+          "position_id": "01948b27-3510-4bcc-8458-8067ab686178",
+          "pos": [
+            7.54,
+            0.12,
+            18.72
+          ],
+          "stage_id": 6016004,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016004_name"
+        },
+        {
+          "game_object": "M-16-5",
+          "position_id": "ef76cbeb-e5dc-4169-b051-d8070f9a4ae1",
+          "pos": [
+            10.46,
+            0.16,
+            3.15
+          ],
+          "stage_id": 6016005,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016005_name"
+        },
+        {
+          "game_object": "M-16-6",
+          "position_id": "ce0a72ae-882d-460f-94a3-eb94c20c5aab",
+          "pos": [
+            3.68,
+            0.06,
+            1.29
+          ],
+          "stage_id": 6016006,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016006_name"
+        },
+        {
+          "game_object": "M-16-7_El_St",
+          "position_id": "6754f083-0bb0-44ea-ba4e-63658345a3df",
+          "pos": [
+            6.52,
+            0.16,
+            -7.9
+          ],
+          "stage_id": 6016007,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016004,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016007_name"
+        },
+        {
+          "game_object": "S-16-1",
+          "position_id": "10f1cdf9-6cf9-4a26-87fc-c47d81bd95ee",
+          "pos": [
+            20.69,
+            0.678,
+            -58.78
+          ],
+          "stage_id": 6016008,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 1016001,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016008_name"
+        },
+        {
+          "game_object": "S-16-2",
+          "position_id": "28638323-0a10-4469-a89c-9a206b4b99d4",
+          "pos": [
+            26.42,
+            0.691,
+            -51.17
+          ],
+          "stage_id": 6016009,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 1016001,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016009_name"
+        },
+        {
+          "game_object": "S-16-3",
+          "position_id": "465c2200-a57c-46cd-956b-16c1abd00a1e",
+          "pos": [
+            30.72,
+            0.646,
+            -52.53
+          ],
+          "stage_id": 6016010,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 1016001,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016010_name"
+        },
+        {
+          "game_object": "M-16-8",
+          "position_id": "9bc34689-3558-44ca-a586-2c2f64cf8af6",
+          "pos": [
+            -0.59,
+            0.68,
+            -28.09
+          ],
+          "stage_id": 6016011,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016011_name"
+        },
+        {
+          "game_object": "M-16-8A-1",
+          "position_id": "62dcec99-6dde-49a6-963f-baa0aba90086",
+          "pos": [
+            -7.67,
+            0.648,
+            -56.17
+          ],
+          "stage_id": 6016012,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016012_name"
+        },
+        {
+          "game_object": "M-16-8B-1",
+          "position_id": "4f709686-151b-446c-917e-b341c2e59b09",
+          "pos": [
+            -33.07,
+            1.18,
+            -22.91
+          ],
+          "stage_id": 6016013,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016013_name"
+        },
+        {
+          "game_object": "M-16-8B-2",
+          "position_id": "05761009-7ff9-4c4d-9c84-1aa201d200eb",
+          "pos": [
+            -36.05,
+            1.17,
+            -27.07
+          ],
+          "stage_id": 6016014,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016014_name"
+        },
+        {
+          "game_object": "M-16-9",
+          "position_id": "548502fc-4b40-443f-9f9a-b44644704221",
+          "pos": [
+            -34.39,
+            1.17,
+            -59.58
+          ],
+          "stage_id": 6016015,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016015_name"
+        },
+        {
+          "game_object": "M-16-10",
+          "position_id": "c1825244-a458-4280-8f83-1df88f572d99",
+          "pos": [
+            -33.63,
+            0.649,
+            -65.59
+          ],
+          "stage_id": 6016016,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016016_name"
+        },
+        {
+          "game_object": "M-16-11_El_St",
+          "position_id": "13abf350-4758-44eb-969a-a735dfe0c5d3",
+          "pos": [
+            -41.03,
+            0.657,
+            -65.15
+          ],
+          "stage_id": 6016017,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016005,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016017_name"
+        },
+        {
+          "game_object": "M-16-12_St",
+          "position_id": "fdda3079-5411-483a-8b68-6ef575e3a7e6",
+          "pos": [
+            -11.43,
+            0.043,
+            5.8
+          ],
+          "stage_id": 6016018,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016006,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016018_name"
+        },
+        {
+          "game_object": "M-16-13",
+          "position_id": "9a74232b-392f-4c6d-8981-bd53c0a89c26",
+          "pos": [
+            -21.34,
+            0.046,
+            6.97
+          ],
+          "stage_id": 6016019,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016019_name"
+        },
+        {
+          "game_object": "M-16-14_El_St",
+          "position_id": "c180e9c0-a127-41f1-9205-483a3824d1ab",
+          "pos": [
+            -28.66,
+            0.009,
+            11.82
+          ],
+          "stage_id": 6016020,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016007,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016020_name"
+        },
+        {
+          "game_object": "M-16-15",
+          "position_id": "156f4eb2-98bf-4d8e-a968-4edfb6e0731a",
+          "pos": [
+            -35.85,
+            0.002,
+            15.78
+          ],
+          "stage_id": 6016021,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016021_name"
+        },
+        {
+          "game_object": "M-16-16",
+          "position_id": "822f0f8c-e63e-465b-8f2a-869f1e35c127",
+          "pos": [
+            -42.03,
+            0.068,
+            17.21
+          ],
+          "stage_id": 6016022,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016022_name"
+        },
+        {
+          "game_object": "M-16-17_El_St",
+          "position_id": "5702e0a6-8626-4363-bb1b-14bfe4d8b48c",
+          "pos": [
+            -39.93,
+            -0.004,
+            22.74
+          ],
+          "stage_id": 6016023,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016008,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016023_name"
+        },
+        {
+          "game_object": "S-16-4",
+          "position_id": "e50bc0f9-e1f2-47b2-9ef6-a80b561513f0",
+          "pos": [
+            -15.3752,
+            -0.022,
+            41.2297
+          ],
+          "stage_id": 6016024,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 5016001,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016024_name"
+        },
+        {
+          "game_object": "S-16-5",
+          "position_id": "4b23e14c-00b7-46b3-a052-2e6c14b70000",
+          "pos": [
+            -10.3256,
+            -0.007,
+            43.4139
+          ],
+          "stage_id": 6016025,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 5016001,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016025_name"
+        },
+        {
+          "game_object": "S-16-6",
+          "position_id": "53f6421d-898b-44e3-831f-6aca08024da8",
+          "pos": [
+            -10.0,
+            0.022,
+            38.53
+          ],
+          "stage_id": 6016026,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 5016001,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016026_name"
+        },
+        {
+          "game_object": "M-16-17A-1",
+          "position_id": "88c97be3-f0e1-4a37-9245-041ffc03f860",
+          "pos": [
+            -50.55,
+            0.034,
+            36.77
+          ],
+          "stage_id": 6016027,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016027_name"
+        },
+        {
+          "game_object": "M-16-17B-1",
+          "position_id": "0fc96858-adbd-4998-b99c-60f5915a843b",
+          "pos": [
+            -27.58,
+            0.001,
+            43.58
+          ],
+          "stage_id": 6016028,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016028_name"
+        },
+        {
+          "game_object": "M-16-18",
+          "position_id": "51376cf0-f3a9-4edd-9f69-62d0dc7b8a78",
+          "pos": [
+            -46.06,
+            0.018,
+            46.19
+          ],
+          "stage_id": 6016029,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016029_name"
+        },
+        {
+          "game_object": "M-16-19_El_St",
+          "position_id": "d82e2612-0d13-4f86-89c5-1b844c07623d",
+          "pos": [
+            -45.19,
+            0.005,
+            52.37
+          ],
+          "stage_id": 6016030,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016009,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016030_name"
+        },
+        {
+          "game_object": "M-16-20",
+          "position_id": "8e286569-951a-44f9-8279-51a6c1af8d86",
+          "pos": [
+            -45.0,
+            0.006,
+            61.85
+          ],
+          "stage_id": 6016031,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016010,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016031_name"
+        },
+        {
+          "game_object": "M-16-21",
+          "position_id": "a6ff1757-6aba-44c9-9430-58c37055eac2",
+          "pos": [
+            -37.92,
+            -0.002,
+            72.01
+          ],
+          "stage_id": 6016032,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016032_name"
+        },
+        {
+          "game_object": "M-16-22_El_St",
+          "position_id": "af9cdad2-176e-4be3-80d1-cd420fcfd372",
+          "pos": [
+            -22.35,
+            0.014,
+            69.33
+          ],
+          "stage_id": 6016033,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016011,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016033_name"
+        },
+        {
+          "game_object": "M-16-23",
+          "position_id": "87dfd29f-98ae-47f9-ad56-d23908ec7f8d",
+          "pos": [
+            -3.32,
+            0.021,
+            60.14
+          ],
+          "stage_id": 6016034,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016034_name"
+        },
+        {
+          "game_object": "M-16-24",
+          "position_id": "5c0b91b9-e945-40cd-ac0e-0459d83e9472",
+          "pos": [
+            2.09,
+            -0.009,
+            63.74
+          ],
+          "stage_id": 6016035,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016035_name"
+        },
+        {
+          "game_object": "M-16-25_El_St",
+          "position_id": "f2ad99f4-4759-45ee-a89e-8061f57c6620",
+          "pos": [
+            0.5,
+            0.055,
+            53.52
+          ],
+          "stage_id": 6016036,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016012,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016036_name"
+        },
+        {
+          "game_object": "M-16-26",
+          "position_id": "03c2d157-cb15-483c-9a43-264a6db0d5fe",
+          "pos": [
+            25.41,
+            0.092,
+            54.76
+          ],
+          "stage_id": 6016037,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016037_name"
+        },
+        {
+          "game_object": "M-16-27",
+          "position_id": "b33f081e-f04b-4aac-925b-b727bc590f40",
+          "pos": [
+            24.73,
+            0.038,
+            47.13
+          ],
+          "stage_id": 6016038,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": true,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016038_name"
+        },
+        {
+          "game_object": "M-16-28_Boss",
+          "position_id": "8ba0f7c8-84a3-4547-ac8d-adbf5ed8c7bd",
+          "pos": [
+            33.04,
+            0.5,
+            44.66
+          ],
+          "stage_id": 6016039,
+          "category": 4,
+          "category_name": "boss",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8016013,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016039_name"
+        },
+        {
+          "game_object": "S-16-7",
+          "position_id": "88031521-c548-4bd9-8cc3-c11325b07ab3",
+          "pos": [
+            18.16,
+            0.04,
+            24.97
+          ],
+          "stage_id": 6016040,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 16001,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016040_name"
+        },
+        {
+          "game_object": "S=16-8",
+          "position_id": "9414a915-0bae-45b0-87d5-b67fffe48c71",
+          "pos": [
+            12.15,
+            -0.019,
+            23.75
+          ],
+          "stage_id": 6016041,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 16001,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016041_name"
+        },
+        {
+          "game_object": "16-EX01",
+          "position_id": "2dd54cd2-f1f5-48b8-8e33-312f8b91c7cb",
+          "pos": [
+            -1.79,
+            1.16,
+            -51.94
+          ],
+          "stage_id": 6016042,
+          "category": 3,
+          "category_name": "ex",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6016017
+          ],
+          "name_key": "Locale_Stage:6016042_name"
+        },
+        {
+          "game_object": "16-EX02",
+          "position_id": "7bebb18b-638a-4404-915b-28669bbd4eb8",
+          "pos": [
+            -9.49,
+            0.498,
+            21.63
+          ],
+          "stage_id": 6016043,
+          "category": 3,
+          "category_name": "ex",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            6016023
+          ],
+          "name_key": "Locale_Stage:6016043_name"
+        }
+      ],
+      "doors": [
+        {
+          "game_object": "Door_A",
+          "position_id": "61cf11bc-aca5-48e6-9df0-23967e4d8700",
+          "pos": [
+            9.3255,
+            0.9713,
+            -60.9199
+          ],
+          "yaw_deg": -56.7336,
+          "width": 7.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "e37c3617-29e1-4e7f-a2ba-04ae85468945"
+          ]
+        },
+        {
+          "game_object": "Door_B",
+          "position_id": "47ff0231-a92c-4812-abf6-5dd91e4b5068",
+          "pos": [
+            -20.1542,
+            0.11,
+            41.0711
+          ],
+          "yaw_deg": -102.7788,
+          "width": 8.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "7e449439-fb26-437b-bd25-6ca7fc99925f"
+          ]
+        },
+        {
+          "game_object": "Door_C",
+          "position_id": "c66958a8-a39e-4b82-8a7e-b79979c8aa29",
+          "pos": [
+            12.5133,
+            0.11,
+            30.9602
+          ],
+          "yaw_deg": -24.9887,
+          "width": 8.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "a0dc2f06-84fe-433b-ba4a-db270acc1634"
+          ]
+        },
+        {
+          "game_object": "Door_D_1",
+          "position_id": "1d4285ae-1e20-4a55-a6da-c6d5f51f4e98",
+          "pos": [
+            13.7562,
+            0.11,
+            8.885
+          ],
+          "yaw_deg": 16.0512,
+          "width": 11.0,
+          "door_type": 2,
+          "start_state": 0,
+          "repeatable": true,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "927d5af0-d098-4cc0-8211-6d0e99794c72"
+          ]
+        },
+        {
+          "game_object": "Door_D_2",
+          "position_id": "2b66928d-9f3f-499f-b3aa-b90e75a06e71",
+          "pos": [
+            -4.986,
+            0.062,
+            2.838
+          ],
+          "yaw_deg": 107.3794,
+          "width": 8.0,
+          "door_type": 1,
+          "start_state": 1,
+          "repeatable": true,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "927d5af0-d098-4cc0-8211-6d0e99794c72"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "game_object": "LevelTrigger_A",
+          "position_id": "e37c3617-29e1-4e7f-a2ba-04ae85468945",
+          "pos": [
+            -51.3254,
+            0.639,
+            -25.1738
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_B",
+          "position_id": "7e449439-fb26-437b-bd25-6ca7fc99925f",
+          "pos": [
+            -27.53,
+            0.02,
+            51.19
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_C",
+          "position_id": "a0dc2f06-84fe-433b-ba4a-db270acc1634",
+          "pos": [
+            15.71,
+            0.01,
+            56.51
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_D",
+          "position_id": "927d5af0-d098-4cc0-8211-6d0e99794c72",
+          "pos": [
+            3.64,
+            -0.019,
+            18.49
+          ],
+          "switch_type": 2,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        }
+      ],
+      "portals": [
+        {
+          "game_object": "Portal_Enter_",
+          "position_id": "f75c8e27-671f-484c-9fb7-9592276a0194",
+          "pos": [
+            -54.873,
+            0.731,
+            -62.3603
+          ],
+          "portal_type": 1
+        },
+        {
+          "game_object": "Portal_Exit_",
+          "position_id": "b4097a9b-c014-4bbd-b414-09040ff25cee",
+          "pos": [
+            33.807,
+            0.03,
+            8.8797
+          ],
+          "portal_type": 1
+        }
+      ],
+      "portal_sets": [
+        {
+          "game_object": "PortalSet",
+          "position_id": "e4527d45-04ae-4097-b90f-976c26311e6e",
+          "portal_type": 1,
+          "enter_id": "f75c8e27-671f-484c-9fb7-9592276a0194",
+          "exit_id": "b4097a9b-c014-4bbd-b414-09040ff25cee",
+          "enter_pos": [
+            -54.873,
+            0.731,
+            -62.3603
+          ],
+          "exit_pos": [
+            33.807,
+            0.03,
+            8.8797
+          ],
+          "bind_trigger_ids": []
+        }
+      ],
+      "items": [
+        {
+          "game_object": "Fi_01_item",
+          "position_id": "a4191761-bcb0-42c9-a30e-6e6eb50e56d3",
+          "pos": [
+            35.75,
+            2.2,
+            -12.8
+          ],
+          "item_id": 50016001,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_02_item",
+          "position_id": "bb30e1aa-8e6c-4783-a7ec-1351fc00c507",
+          "pos": [
+            -7.51,
+            0.0,
+            45.11
+          ],
+          "item_id": 50016002,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_03_bgm",
+          "position_id": "694eaf02-139f-4e97-8f46-deee1d80b3fb",
+          "pos": [
+            16.91,
+            0.0,
+            30.13
+          ],
+          "item_id": 50016201,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_04_bgm",
+          "position_id": "12002d79-3af6-4db8-b038-f42d3990b676",
+          "pos": [
+            -44.74,
+            0.5,
+            -32.5
+          ],
+          "item_id": 50016202,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_05_bgm",
+          "position_id": "21a9bee5-2af4-4938-8453-cbaf1fb3ec8f",
+          "pos": [
+            -48.7,
+            0.0,
+            31.38
+          ],
+          "item_id": 50016203,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_06_bgm",
+          "position_id": "80a91e62-6846-4aea-9cab-d4c964100e08",
+          "pos": [
+            49.0,
+            0.5,
+            -61.0
+          ],
+          "item_id": 50016204,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_07_bgm",
+          "position_id": "3eedd03f-da22-4450-878e-62999bf96aab",
+          "pos": [
+            23.85,
+            0.0,
+            61.81
+          ],
+          "item_id": 50016205,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_08_memory",
+          "position_id": "5149dfef-17cb-4ef1-b2cc-82c90a4fde8a",
+          "pos": [
+            -2.26,
+            0.05,
+            -23.16
+          ],
+          "item_id": 50016301,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_09_memory",
+          "position_id": "5f7b16f1-16d7-4ef0-98a7-c756b75424ba",
+          "pos": [
+            -43.28,
+            0.4,
+            -58.71
+          ],
+          "item_id": 50016302,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_10_memory",
+          "position_id": "76b764f1-711d-4bdf-895f-616a5242b142",
+          "pos": [
+            -35.68,
+            0.0,
+            44.87
+          ],
+          "item_id": 50016303,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_11_memory",
+          "position_id": "2e1ed32c-234b-410f-8686-6c3b1f7145b7",
+          "pos": [
+            -5.5,
+            0.0,
+            76.55
+          ],
+          "item_id": 50016304,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_12_memory",
+          "position_id": "d3a94995-642a-4daf-8df6-dde85a4198dc",
+          "pos": [
+            51.99,
+            0.5,
+            -29.7
+          ],
+          "item_id": 50016305,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_13_memory",
+          "position_id": "8d1e0dcf-3366-43ea-b859-4a41b7bdbe8b",
+          "pos": [
+            8.24,
+            0.5,
+            -64.43
+          ],
+          "item_id": 50016306,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_14_memory",
+          "position_id": "30966113-a568-414c-bc16-52e1fc9f30a2",
+          "pos": [
+            56.91,
+            0.0,
+            77.19
+          ],
+          "item_id": 50016307,
+          "is_complete_reward": false
+        }
+      ]
+    },
+    "hard": {
+      "field_id": "fcbg_iceland_hard_004",
+      "squad_spawners": [
+        {
+          "game_object": "SquadSpawner",
+          "position_id": "0e0169a4-d779-40b2-a6b2-2da9a019d4da",
+          "pos": [
+            54.17,
+            0.77,
+            -54.56
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "game_object": "M-16-1_St",
+          "position_id": "af753834-baff-4275-9d40-ec76f68d74c9",
+          "pos": [
+            52.44,
+            0.69,
+            -44.04
+          ],
+          "stage_id": 7016001,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016001_name"
+        },
+        {
+          "game_object": "M-16-2_St",
+          "position_id": "40ab37f1-5da8-4780-aebd-99a6f4f03174",
+          "pos": [
+            47.48,
+            0.69,
+            -31.98
+          ],
+          "stage_id": 7016002,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016002_name"
+        },
+        {
+          "game_object": "M-16-3_St",
+          "position_id": "e8e0c274-a51e-4252-98d5-61dea4f9cd1c",
+          "pos": [
+            21.62,
+            0.05,
+            15.39
+          ],
+          "stage_id": 7016003,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016003_name"
+        },
+        {
+          "game_object": "M-16-4",
+          "position_id": "01948b27-3510-4bcc-8458-8067ab686178",
+          "pos": [
+            8.06,
+            0.05,
+            18.73
+          ],
+          "stage_id": 7016004,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016004_name"
+        },
+        {
+          "game_object": "M-16-5",
+          "position_id": "ef76cbeb-e5dc-4169-b051-d8070f9a4ae1",
+          "pos": [
+            10.46,
+            -0.004,
+            3.15
+          ],
+          "stage_id": 7016005,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016005_name"
+        },
+        {
+          "game_object": "M-16-6",
+          "position_id": "ce0a72ae-882d-460f-94a3-eb94c20c5aab",
+          "pos": [
+            3.68,
+            0.006,
+            1.29
+          ],
+          "stage_id": 7016006,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016006_name"
+        },
+        {
+          "game_object": "M-16-7_El_St",
+          "position_id": "6754f083-0bb0-44ea-ba4e-63658345a3df",
+          "pos": [
+            6.52,
+            0.35,
+            -7.9
+          ],
+          "stage_id": 7016007,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016007_name"
+        },
+        {
+          "game_object": "M-16-8",
+          "position_id": "9bc34689-3558-44ca-a586-2c2f64cf8af6",
+          "pos": [
+            -0.59,
+            0.65,
+            -28.09
+          ],
+          "stage_id": 7016011,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016011_name"
+        },
+        {
+          "game_object": "M-16-8A-1",
+          "position_id": "62dcec99-6dde-49a6-963f-baa0aba90086",
+          "pos": [
+            -7.67,
+            0.68,
+            -56.17
+          ],
+          "stage_id": 7016012,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016012_name"
+        },
+        {
+          "game_object": "M-16-8B-1",
+          "position_id": "4f709686-151b-446c-917e-b341c2e59b09",
+          "pos": [
+            -33.56,
+            0.67,
+            -23.41
+          ],
+          "stage_id": 7016013,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016013_name"
+        },
+        {
+          "game_object": "M-16-8B-2",
+          "position_id": "05761009-7ff9-4c4d-9c84-1aa201d200eb",
+          "pos": [
+            -36.37,
+            0.71,
+            -26.94
+          ],
+          "stage_id": 7016014,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016014_name"
+        },
+        {
+          "game_object": "M-16-9",
+          "position_id": "548502fc-4b40-443f-9f9a-b44644704221",
+          "pos": [
+            -34.39,
+            0.67,
+            -59.58
+          ],
+          "stage_id": 7016015,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016015_name"
+        },
+        {
+          "game_object": "M-16-10",
+          "position_id": "c1825244-a458-4280-8f83-1df88f572d99",
+          "pos": [
+            -33.63,
+            0.64,
+            -65.59
+          ],
+          "stage_id": 7016016,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016016_name"
+        },
+        {
+          "game_object": "M-16-11_El_St",
+          "position_id": "13abf350-4758-44eb-969a-a735dfe0c5d3",
+          "pos": [
+            -41.03,
+            0.64,
+            -65.15
+          ],
+          "stage_id": 7016017,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016017_name"
+        },
+        {
+          "game_object": "M-16-12_St",
+          "position_id": "fdda3079-5411-483a-8b68-6ef575e3a7e6",
+          "pos": [
+            -11.43,
+            0.03,
+            5.8
+          ],
+          "stage_id": 7016018,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016018_name"
+        },
+        {
+          "game_object": "M-16-13",
+          "position_id": "9a74232b-392f-4c6d-8981-bd53c0a89c26",
+          "pos": [
+            -20.71,
+            0.08,
+            7.34
+          ],
+          "stage_id": 7016019,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016019_name"
+        },
+        {
+          "game_object": "M-16-14_El_St",
+          "position_id": "c180e9c0-a127-41f1-9205-483a3824d1ab",
+          "pos": [
+            -28.66,
+            0.01,
+            11.82
+          ],
+          "stage_id": 7016020,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016020_name"
+        },
+        {
+          "game_object": "M-16-15",
+          "position_id": "156f4eb2-98bf-4d8e-a968-4edfb6e0731a",
+          "pos": [
+            -35.85,
+            0.03,
+            15.78
+          ],
+          "stage_id": 7016021,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016021_name"
+        },
+        {
+          "game_object": "M-16-16",
+          "position_id": "822f0f8c-e63e-465b-8f2a-869f1e35c127",
+          "pos": [
+            -42.03,
+            0.03,
+            17.21
+          ],
+          "stage_id": 7016022,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016022_name"
+        },
+        {
+          "game_object": "M-16-17_El_St",
+          "position_id": "5702e0a6-8626-4363-bb1b-14bfe4d8b48c",
+          "pos": [
+            -39.93,
+            0.03,
+            22.74
+          ],
+          "stage_id": 7016023,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016023_name"
+        },
+        {
+          "game_object": "M-16-17A-1",
+          "position_id": "88c97be3-f0e1-4a37-9245-041ffc03f860",
+          "pos": [
+            -50.55,
+            0.02,
+            36.77
+          ],
+          "stage_id": 7016027,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016027_name"
+        },
+        {
+          "game_object": "M-16-17B-1",
+          "position_id": "0fc96858-adbd-4998-b99c-60f5915a843b",
+          "pos": [
+            -27.58,
+            0.02,
+            43.58
+          ],
+          "stage_id": 7016028,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016028_name"
+        },
+        {
+          "game_object": "M-16-18",
+          "position_id": "51376cf0-f3a9-4edd-9f69-62d0dc7b8a78",
+          "pos": [
+            -46.06,
+            0.07,
+            46.19
+          ],
+          "stage_id": 7016029,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016029_name"
+        },
+        {
+          "game_object": "M-16-19_El_St",
+          "position_id": "d82e2612-0d13-4f86-89c5-1b844c07623d",
+          "pos": [
+            -45.19,
+            0.07,
+            52.37
+          ],
+          "stage_id": 7016030,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016030_name"
+        },
+        {
+          "game_object": "M-16-20",
+          "position_id": "8e286569-951a-44f9-8279-51a6c1af8d86",
+          "pos": [
+            -45.0,
+            0.02,
+            61.85
+          ],
+          "stage_id": 7016031,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016031_name"
+        },
+        {
+          "game_object": "M-16-21",
+          "position_id": "a6ff1757-6aba-44c9-9430-58c37055eac2",
+          "pos": [
+            -37.92,
+            0.02,
+            72.01
+          ],
+          "stage_id": 7016032,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016032_name"
+        },
+        {
+          "game_object": "M-16-22_El_St",
+          "position_id": "af9cdad2-176e-4be3-80d1-cd420fcfd372",
+          "pos": [
+            -22.35,
+            0.02,
+            69.33
+          ],
+          "stage_id": 7016033,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016033_name"
+        },
+        {
+          "game_object": "M-16-23",
+          "position_id": "87dfd29f-98ae-47f9-ad56-d23908ec7f8d",
+          "pos": [
+            -3.32,
+            0.04,
+            60.14
+          ],
+          "stage_id": 7016034,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016034_name"
+        },
+        {
+          "game_object": "M-16-24",
+          "position_id": "5c0b91b9-e945-40cd-ac0e-0459d83e9472",
+          "pos": [
+            2.09,
+            0.04,
+            63.74
+          ],
+          "stage_id": 7016035,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016035_name"
+        },
+        {
+          "game_object": "M-16-25_El_St",
+          "position_id": "f2ad99f4-4759-45ee-a89e-8061f57c6620",
+          "pos": [
+            0.5,
+            0.04,
+            53.52
+          ],
+          "stage_id": 7016036,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016036_name"
+        },
+        {
+          "game_object": "M-16-26",
+          "position_id": "03c2d157-cb15-483c-9a43-264a6db0d5fe",
+          "pos": [
+            25.41,
+            0.06,
+            54.76
+          ],
+          "stage_id": 7016037,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016037_name"
+        },
+        {
+          "game_object": "M-16-27",
+          "position_id": "b33f081e-f04b-4aac-925b-b727bc590f40",
+          "pos": [
+            24.73,
+            0.06,
+            47.13
+          ],
+          "stage_id": 7016038,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016038_name"
+        },
+        {
+          "game_object": "M-16-28_Boss",
+          "position_id": "8ba0f7c8-84a3-4547-ac8d-adbf5ed8c7bd",
+          "pos": [
+            33.7,
+            0.5,
+            44.77
+          ],
+          "stage_id": 7016039,
+          "category": 4,
+          "category_name": "boss",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7016039_name"
+        },
+        {
+          "game_object": "16-EX01",
+          "position_id": "2dd54cd2-f1f5-48b8-8e33-312f8b91c7cb",
+          "pos": [
+            -1.79,
+            1.16,
+            -51.94
+          ],
+          "stage_id": 7016042,
+          "category": 3,
+          "category_name": "ex",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7016017
+          ],
+          "name_key": "Locale_Stage:7016042_name"
+        },
+        {
+          "game_object": "16-EX02",
+          "position_id": "7bebb18b-638a-4404-915b-28669bbd4eb8",
+          "pos": [
+            -9.49,
+            0.498,
+            21.63
+          ],
+          "stage_id": 7016043,
+          "category": 3,
+          "category_name": "ex",
+          "stage_type": 2,
+          "stage_type_name": "sub",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": false,
+          "spawn_after_stage_ids": [
+            7016023
+          ],
+          "name_key": "Locale_Stage:7016043_name"
+        }
+      ],
+      "doors": [
+        {
+          "game_object": "Door_A",
+          "position_id": "61cf11bc-aca5-48e6-9df0-23967e4d8700",
+          "pos": [
+            9.3255,
+            0.9713,
+            -60.9199
+          ],
+          "yaw_deg": -56.7336,
+          "width": 7.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "e37c3617-29e1-4e7f-a2ba-04ae85468945"
+          ]
+        },
+        {
+          "game_object": "Door_B",
+          "position_id": "47ff0231-a92c-4812-abf6-5dd91e4b5068",
+          "pos": [
+            -20.1542,
+            0.11,
+            41.0711
+          ],
+          "yaw_deg": -102.7788,
+          "width": 8.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "7e449439-fb26-437b-bd25-6ca7fc99925f"
+          ]
+        },
+        {
+          "game_object": "Door_C",
+          "position_id": "c66958a8-a39e-4b82-8a7e-b79979c8aa29",
+          "pos": [
+            12.5133,
+            0.11,
+            30.9602
+          ],
+          "yaw_deg": -24.9887,
+          "width": 8.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "a0dc2f06-84fe-433b-ba4a-db270acc1634"
+          ]
+        },
+        {
+          "game_object": "Door_D_1",
+          "position_id": "1d4285ae-1e20-4a55-a6da-c6d5f51f4e98",
+          "pos": [
+            13.7562,
+            0.11,
+            8.885
+          ],
+          "yaw_deg": 16.0512,
+          "width": 11.0,
+          "door_type": 2,
+          "start_state": 0,
+          "repeatable": true,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "927d5af0-d098-4cc0-8211-6d0e99794c72"
+          ]
+        },
+        {
+          "game_object": "Door_D_2",
+          "position_id": "2b66928d-9f3f-499f-b3aa-b90e75a06e71",
+          "pos": [
+            -4.986,
+            0.062,
+            2.838
+          ],
+          "yaw_deg": 107.3794,
+          "width": 8.0,
+          "door_type": 1,
+          "start_state": 1,
+          "repeatable": true,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "927d5af0-d098-4cc0-8211-6d0e99794c72"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "game_object": "LevelTrigger_A",
+          "position_id": "e37c3617-29e1-4e7f-a2ba-04ae85468945",
+          "pos": [
+            -51.3254,
+            0.611,
+            -25.1738
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_B",
+          "position_id": "7e449439-fb26-437b-bd25-6ca7fc99925f",
+          "pos": [
+            -27.53,
+            -0.03,
+            51.19
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_C",
+          "position_id": "a0dc2f06-84fe-433b-ba4a-db270acc1634",
+          "pos": [
+            15.62,
+            -0.015,
+            56.4
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_D",
+          "position_id": "927d5af0-d098-4cc0-8211-6d0e99794c72",
+          "pos": [
+            4.33,
+            -0.024,
+            18.62
+          ],
+          "switch_type": 2,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        }
+      ],
+      "portals": [
+        {
+          "game_object": "Portal_Enter_",
+          "position_id": "f75c8e27-671f-484c-9fb7-9592276a0194",
+          "pos": [
+            -54.873,
+            0.5827,
+            -62.3603
+          ],
+          "portal_type": 1
+        },
+        {
+          "game_object": "Portal_Exit_",
+          "position_id": "b4097a9b-c014-4bbd-b414-09040ff25cee",
+          "pos": [
+            33.807,
+            -0.1183,
+            8.8797
+          ],
+          "portal_type": 1
+        }
+      ],
+      "portal_sets": [
+        {
+          "game_object": "PortalSet",
+          "position_id": "e4527d45-04ae-4097-b90f-976c26311e6e",
+          "portal_type": 1,
+          "enter_id": "f75c8e27-671f-484c-9fb7-9592276a0194",
+          "exit_id": "b4097a9b-c014-4bbd-b414-09040ff25cee",
+          "enter_pos": [
+            -54.873,
+            0.5827,
+            -62.3603
+          ],
+          "exit_pos": [
+            33.807,
+            -0.1183,
+            8.8797
+          ],
+          "bind_trigger_ids": []
+        }
+      ],
+      "items": [
+        {
+          "game_object": "Fi_01_item",
+          "position_id": "e21d946b-71c0-4e8a-adc8-4c1f00e1b4b5",
+          "pos": [
+            28.42,
+            0.0,
+            -46.84
+          ],
+          "item_id": 54016001,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_02_item",
+          "position_id": "494b5e09-cce0-437d-83d4-9516724e0925",
+          "pos": [
+            -52.68,
+            0.0,
+            33.12
+          ],
+          "item_id": 54016002,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_03_memory",
+          "position_id": "0fd081fe-14ae-4649-bf20-57733e729d8e",
+          "pos": [
+            42.45,
+            1.55,
+            -14.5
+          ],
+          "item_id": 54016201,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_04_memory",
+          "position_id": "d348f3b2-4159-45b7-8429-6999f604dcc2",
+          "pos": [
+            -19.72,
+            0.0,
+            -61.13
+          ],
+          "item_id": 54016202,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_05_memory",
+          "position_id": "31341258-3ab6-4ca8-8f41-94471795c9d6",
+          "pos": [
+            -26.08,
+            0.55,
+            -3.58
+          ],
+          "item_id": 54016203,
+          "is_complete_reward": false
+        },
+        {
+          "game_object": "Fi_06_memory",
+          "position_id": "14c66908-579a-4a6a-a4d7-f07b68728b6e",
+          "pos": [
+            44.3,
+            -0.7,
+            42.45
+          ],
+          "item_id": 54016204,
+          "is_complete_reward": false
+        }
+      ]
+    },
+    "story": {
+      "field_id": "fcbg_iceland_story_004",
+      "squad_spawners": [
+        {
+          "game_object": "SquadSpawner",
+          "position_id": "b4eee62a-066c-4e37-a4d5-e14265e82d69",
+          "pos": [
+            54.17,
+            0.77,
+            -54.56
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "game_object": "M-16-1_St",
+          "position_id": "af753834-baff-4275-9d40-ec76f68d74c9",
+          "pos": [
+            52.44,
+            0.686,
+            -44.04
+          ],
+          "stage_id": 8016001,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016001_name"
+        },
+        {
+          "game_object": "M-16-2_St",
+          "position_id": "40ab37f1-5da8-4780-aebd-99a6f4f03174",
+          "pos": [
+            47.48,
+            0.71,
+            -31.98
+          ],
+          "stage_id": 8016002,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016002_name"
+        },
+        {
+          "game_object": "M-16-3_St",
+          "position_id": "e8e0c274-a51e-4252-98d5-61dea4f9cd1c",
+          "pos": [
+            21.3,
+            0.12,
+            16.54
+          ],
+          "stage_id": 8016003,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016003_name"
+        },
+        {
+          "game_object": "M-16-7_El_St",
+          "position_id": "6754f083-0bb0-44ea-ba4e-63658345a3df",
+          "pos": [
+            6.52,
+            0.16,
+            -7.9
+          ],
+          "stage_id": 8016004,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016007_name"
+        },
+        {
+          "game_object": "M-16-11_El_St",
+          "position_id": "13abf350-4758-44eb-969a-a735dfe0c5d3",
+          "pos": [
+            -41.03,
+            0.657,
+            -65.15
+          ],
+          "stage_id": 8016005,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016017_name"
+        },
+        {
+          "game_object": "M-16-12_St",
+          "position_id": "fdda3079-5411-483a-8b68-6ef575e3a7e6",
+          "pos": [
+            -11.43,
+            0.043,
+            5.8
+          ],
+          "stage_id": 8016006,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016018_name"
+        },
+        {
+          "game_object": "M-16-14_El_St",
+          "position_id": "c180e9c0-a127-41f1-9205-483a3824d1ab",
+          "pos": [
+            -28.66,
+            0.009,
+            11.82
+          ],
+          "stage_id": 8016007,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016020_name"
+        },
+        {
+          "game_object": "M-16-17_El_St",
+          "position_id": "5702e0a6-8626-4363-bb1b-14bfe4d8b48c",
+          "pos": [
+            -39.93,
+            -0.004,
+            22.74
+          ],
+          "stage_id": 8016008,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016023_name"
+        },
+        {
+          "game_object": "M-16-19_El_St",
+          "position_id": "d82e2612-0d13-4f86-89c5-1b844c07623d",
+          "pos": [
+            -45.19,
+            0.005,
+            52.37
+          ],
+          "stage_id": 8016009,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016030_name"
+        },
+        {
+          "game_object": "M-16-20",
+          "position_id": "8e286569-951a-44f9-8279-51a6c1af8d86",
+          "pos": [
+            -45.0,
+            0.006,
+            61.85
+          ],
+          "stage_id": 8016010,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016031_name"
+        },
+        {
+          "game_object": "M-16-22_El_St",
+          "position_id": "af9cdad2-176e-4be3-80d1-cd420fcfd372",
+          "pos": [
+            -22.35,
+            0.014,
+            69.33
+          ],
+          "stage_id": 8016011,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016033_name"
+        },
+        {
+          "game_object": "M-16-25_El_St",
+          "position_id": "f2ad99f4-4759-45ee-a89e-8061f57c6620",
+          "pos": [
+            0.5,
+            0.055,
+            53.52
+          ],
+          "stage_id": 8016012,
+          "category": 2,
+          "category_name": "scenario",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016036_name"
+        },
+        {
+          "game_object": "M-16-28_Boss",
+          "position_id": "8ba0f7c8-84a3-4547-ac8d-adbf5ed8c7bd",
+          "pos": [
+            33.04,
+            0.5,
+            44.66
+          ],
+          "stage_id": 8016013,
+          "category": 4,
+          "category_name": "boss",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6016039_name"
+        }
+      ],
+      "doors": [
+        {
+          "game_object": "Door_A",
+          "position_id": "61cf11bc-aca5-48e6-9df0-23967e4d8700",
+          "pos": [
+            9.3255,
+            0.9713,
+            -60.9199
+          ],
+          "yaw_deg": -56.7336,
+          "width": 7.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "e37c3617-29e1-4e7f-a2ba-04ae85468945"
+          ]
+        },
+        {
+          "game_object": "Door_B",
+          "position_id": "47ff0231-a92c-4812-abf6-5dd91e4b5068",
+          "pos": [
+            -20.1542,
+            0.11,
+            41.0711
+          ],
+          "yaw_deg": -102.7788,
+          "width": 8.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "7e449439-fb26-437b-bd25-6ca7fc99925f"
+          ]
+        },
+        {
+          "game_object": "Door_C",
+          "position_id": "c66958a8-a39e-4b82-8a7e-b79979c8aa29",
+          "pos": [
+            12.5133,
+            0.11,
+            30.9602
+          ],
+          "yaw_deg": -24.9887,
+          "width": 8.0,
+          "door_type": 0,
+          "start_state": 0,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "a0dc2f06-84fe-433b-ba4a-db270acc1634"
+          ]
+        },
+        {
+          "game_object": "Door_D_1",
+          "position_id": "1d4285ae-1e20-4a55-a6da-c6d5f51f4e98",
+          "pos": [
+            13.7562,
+            0.11,
+            8.885
+          ],
+          "yaw_deg": 16.0512,
+          "width": 11.0,
+          "door_type": 2,
+          "start_state": 0,
+          "repeatable": true,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "927d5af0-d098-4cc0-8211-6d0e99794c72"
+          ]
+        },
+        {
+          "game_object": "Door_D_2",
+          "position_id": "2b66928d-9f3f-499f-b3aa-b90e75a06e71",
+          "pos": [
+            -4.986,
+            0.062,
+            2.838
+          ],
+          "yaw_deg": 107.3794,
+          "width": 8.0,
+          "door_type": 1,
+          "start_state": 1,
+          "repeatable": true,
+          "on_trigger_default": false,
+          "bind_trigger_ids": [
+            "927d5af0-d098-4cc0-8211-6d0e99794c72"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "game_object": "LevelTrigger_A",
+          "position_id": "e37c3617-29e1-4e7f-a2ba-04ae85468945",
+          "pos": [
+            -51.3254,
+            0.639,
+            -25.1738
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_B",
+          "position_id": "7e449439-fb26-437b-bd25-6ca7fc99925f",
+          "pos": [
+            -27.53,
+            0.02,
+            51.19
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_C",
+          "position_id": "a0dc2f06-84fe-433b-ba4a-db270acc1634",
+          "pos": [
+            15.71,
+            0.01,
+            56.51
+          ],
+          "switch_type": 1,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        },
+        {
+          "game_object": "LevelTrigger_D",
+          "position_id": "927d5af0-d098-4cc0-8211-6d0e99794c72",
+          "pos": [
+            3.64,
+            -0.019,
+            18.49
+          ],
+          "switch_type": 2,
+          "repeatable": false,
+          "on_trigger_default": false,
+          "bind_stage_ids": []
+        }
+      ],
+      "portals": [
+        {
+          "game_object": "Portal_Enter_",
+          "position_id": "f75c8e27-671f-484c-9fb7-9592276a0194",
+          "pos": [
+            -54.873,
+            0.731,
+            -62.3603
+          ],
+          "portal_type": 1
+        },
+        {
+          "game_object": "Portal_Exit_",
+          "position_id": "b4097a9b-c014-4bbd-b414-09040ff25cee",
+          "pos": [
+            33.807,
+            0.03,
+            8.8797
+          ],
+          "portal_type": 1
+        }
+      ],
+      "portal_sets": [
+        {
+          "game_object": "PortalSet",
+          "position_id": "e4527d45-04ae-4097-b90f-976c26311e6e",
+          "portal_type": 1,
+          "enter_id": "f75c8e27-671f-484c-9fb7-9592276a0194",
+          "exit_id": "b4097a9b-c014-4bbd-b414-09040ff25cee",
+          "enter_pos": [
+            -54.873,
+            0.731,
+            -62.3603
+          ],
+          "exit_pos": [
+            33.807,
+            0.03,
+            8.8797
+          ],
+          "bind_trigger_ids": []
+        }
+      ],
+      "items": []
+    }
+  }
+}

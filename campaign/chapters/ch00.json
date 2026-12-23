@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "chapter": 0,
+  "key": "ch00",
+  "name_key": "Locale_Stage:chapter_name_00",
+  "field_ids": {
+    "normal": "fcbg_cityforest_000",
+    "hard": "fcbg_cityforest_hard_000",
+    "story": "fcbg_cityforest_story_000"
+  },
+  "camera": {
+    "position_id": "86efdd2d-2aad-4fd1-9ae6-08164485a1be",
+    "initial_pos": [
+      -27.87,
+      45.0,
+      -38.56
+    ],
+    "yaw_deg": 20.789,
+    "pitch_deg": 45.0,
+    "fov_deg": 40.0,
+    "zoom_min": 39.0,
+    "zoom_max": 72.0,
+    "default_dist": 63.569
+  },
+  "navi": {
+    "triangles": 376,
+    "min_xyz": [
+      -22.1627,
+      0.05,
+      -8.5036
+    ],
+    "max_xyz": [
+      17.5079,
+      1.3459,
+      19.531
+    ],
+    "median_y": 0.05
+  },
+  "difficulties": {
+    "normal": {
+      "field_id": "fcbg_cityforest_000",
+      "squad_spawners": [
+        {
+          "game_object": "Player",
+          "position_id": "a365d3ab-2961-4eb8-940b-f68629957b48",
+          "pos": [
+            -14.9,
+            0.0,
+            -3.22
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "game_object": "Stage 0-1",
+          "position_id": "d8faf52a-be12-4994-a759-f64a352aa50f",
+          "pos": [
+            -8.59,
+            0.0,
+            -0.23
+          ],
+          "stage_id": 6000001,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8000001,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6000001_name"
+        },
+        {
+          "game_object": "Stage 0-2",
+          "position_id": "f7cd24e5-62b1-4298-88ed-6d9252cdecf6",
+          "pos": [
+            14.33,
+            0.0,
+            1.07
+          ],
+          "stage_id": 6000002,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8000002,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6000002_name"
+        },
+        {
+          "game_object": "Stage 0-3",
+          "position_id": "75ac44a4-b548-43a1-8c82-c73de36f85f5",
+          "pos": [
+            6.47,
+            0.0,
+            12.76
+          ],
+          "stage_id": 6000003,
+          "category": 4,
+          "category_name": "boss",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 8000003,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6000003_name"
+        }
+      ],
+      "doors": [],
+      "triggers": [],
+      "portals": [],
+      "portal_sets": [],
+      "items": [
+        {
+          "game_object": "ItemSpawner",
+          "position_id": "a75a737e-3785-47f1-881a-dfa0adc7a587",
+          "pos": [
+            6.07,
+            0.117,
+            -0.83
+          ],
+          "item_id": 50000301,
+          "is_complete_reward": false
+        }
+      ]
+    },
+    "hard": {
+      "field_id": "fcbg_cityforest_hard_000",
+      "squad_spawners": [
+        {
+          "game_object": "Player",
+          "position_id": "b9b48e26-e6d5-4840-abd7-9888b5fc54e2",
+          "pos": [
+            -14.9,
+            0.0,
+            -3.22
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "game_object": "Stage 0-1",
+          "position_id": "62686b45-f560-4060-b9d1-ee3c02a45aef",
+          "pos": [
+            -4.66,
+            0.0,
+            -0.14
+          ],
+          "stage_id": 7000001,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7000001_name"
+        },
+        {
+          "game_object": "Stage 0-2",
+          "position_id": "d622cbba-ab04-42cb-80bc-a8d5ab7ab3b0",
+          "pos": [
+            14.33,
+            0.0,
+            1.07
+          ],
+          "stage_id": 7000002,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7000002_name"
+        },
+        {
+          "game_object": "Stage 0-3",
+          "position_id": "de2b0557-6e7a-4685-971b-d82d3ee42dd7",
+          "pos": [
+            6.47,
+            0.0,
+            12.76
+          ],
+          "stage_id": 7000003,
+          "category": 4,
+          "category_name": "boss",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": false,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:7000003_name"
+        }
+      ],
+      "doors": [],
+      "triggers": [],
+      "portals": [],
+      "portal_sets": [],
+      "items": []
+    },
+    "story": {
+      "field_id": "fcbg_cityforest_story_000",
+      "squad_spawners": [
+        {
+          "game_object": "Player",
+          "position_id": "a365d3ab-2961-4eb8-940b-f68629957b48",
+          "pos": [
+            -14.9,
+            0.0,
+            -3.22
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "game_object": "Stage 0-1",
+          "position_id": "d8faf52a-be12-4994-a759-f64a352aa50f",
+          "pos": [
+            -8.59,
+            0.0,
+            -0.23
+          ],
+          "stage_id": 8000001,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6000001_name"
+        },
+        {
+          "game_object": "Stage 0-2",
+          "position_id": "f7cd24e5-62b1-4298-88ed-6d9252cdecf6",
+          "pos": [
+            14.33,
+            0.0,
+            1.07
+          ],
+          "stage_id": 8000002,
+          "category": 0,
+          "category_name": "normal",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6000002_name"
+        },
+        {
+          "game_object": "Stage 0-3",
+          "position_id": "75ac44a4-b548-43a1-8c82-c73de36f85f5",
+          "pos": [
+            6.47,
+            0.0,
+            12.76
+          ],
+          "stage_id": 8000003,
+          "category": 4,
+          "category_name": "boss",
+          "stage_type": 1,
+          "stage_type_name": "main",
+          "stage_child": 0,
+          "parents_id": 0,
+          "group_id": 0,
+          "quick_battle": false,
+          "has_scenario": true,
+          "awake_load": true,
+          "spawn_after_stage_ids": [],
+          "name_key": "Locale_Stage:6000003_name"
+        }
+      ],
+      "doors": [],
+      "triggers": [],
+      "portals": [],
+      "portal_sets": [],
+      "items": []
+    }
+  }
+}
